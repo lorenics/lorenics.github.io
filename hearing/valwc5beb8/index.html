@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>業務フローのヒアリングシート｜ロアニクス株式会社</title>
+<meta name="description" content="業務フローのヒアリングシート">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@700;900&family=Barlow+Semi+Condensed:wght@700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e9eff6;color:#141b26;font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;font-weight:500;font-size:16px;line-height:1.7;line-break:strict;overflow-wrap:anywhere}
+h1,h2,h3,.kicker{word-break:keep-all}
+button,input,textarea{font:inherit;color:inherit}
+.page{max-width:1160px;margin:0 auto;background:#fff;padding:36px 48px 48px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e3eaf1;padding-bottom:16px}
+header img{height:28px}
+header span{font-size:14px;font-weight:700;color:#4a5568}
+.kicker{display:flex;align-items:center;gap:10px;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17px;letter-spacing:.04em;color:#0a5fd0}
+.kicker i{flex:none;display:inline-block;width:30px;height:6px;background:repeating-linear-gradient(135deg,#0a5fd0 0 6px,#fff 6px 12px)}
+h1{margin:8px 0 0;font-family:'Shippori Mincho B1',serif;font-weight:800;font-size:44px;line-height:1.3;letter-spacing:.03em}
+h2{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;font-size:28px;line-height:1.4;letter-spacing:.03em}
+/* 冒頭 */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;margin-top:36px}
+.hero .lead{margin:12px 0 0;color:#26324a;font-size:16.5px}
+.top{background:linear-gradient(135deg,#0b4fb0,#0a5fd0 60%,#2e86d3);border-radius:22px;color:#fff;padding:22px 24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 18px 40px rgba(5,40,110,.18)}
+.top .lab{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:14px;color:#dbe9ff}
+.use{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.14);border-radius:14px;padding:10px 14px}
+.use svg{flex:none;width:44px;height:44px;background:#fff;border-radius:12px;padding:5px}
+.use em{display:block;font-style:normal;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:14px;color:#dbe9ff;line-height:1.2}
+.use b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17px;line-height:1.4}
+.use.last{background:#fff;color:#141b26}.use.last em{color:#f2650c}.use.last svg{background:#fff6ec}
+.arrow{align-self:center;width:0;height:0;border:8px solid transparent;border-top:10px solid #cfe1fb;border-bottom:0;margin:-3px 0}
+/* ご記入にあたって */
+.guide{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+.gd{background:#f3f7fb;border-radius:16px;padding:14px 16px}
+.gd b{display:flex;align-items:center;gap:8px;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:16px;line-height:1.4}
+.gd b::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:#0a5fd0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.5 10.5l3 3 6-7'/%3E%3C/svg%3E") center/20px no-repeat}
+.gd p{margin:6px 0 0;font-size:14.5px;color:#26324a;line-height:1.6}
+/* 上の帯 */
+.bar{position:sticky;top:0;z-index:30;background:#fff;margin:28px -48px 0;padding:10px 48px;border-top:1px solid #e3eaf1;border-bottom:1px solid #e3eaf1;display:flex;align-items:center;gap:7px;box-shadow:0 6px 14px rgba(5,40,110,.05);overflow:hidden}
+.bar a{flex:none;display:flex;align-items:center;gap:6px;text-decoration:none;color:#26324a;font-size:13.5px;font-weight:700;border:1.5px solid #d4e0ee;border-radius:999px;padding:3px 11px 3px 4px;line-height:1.5;white-space:nowrap}
+.bar a i{font-style:normal;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:14px;width:22px;height:22px;border-radius:50%;background:#e3eaf1;color:#26324a;display:flex;align-items:center;justify-content:center}
+.bar a.on{border-color:#0a5fd0;color:#0a5fd0}.bar a.on i{background:#0a5fd0;color:#fff}
+.bar a:hover{background:#f3f7fb}
+.bar .save{margin-left:auto;padding-left:8px;font-size:13px;font-weight:700;color:#4a5568;white-space:nowrap}
+.bar .save b{font-family:'Barlow Semi Condensed',sans-serif;font-size:20px;color:#0a5fd0;margin-right:2px}
+/* 本文と右の図 */
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:30px;align-items:start;margin-top:28px}
+.main{display:flex;flex-direction:column;gap:44px}
+.sec{scroll-margin-top:70px;display:flex;flex-direction:column;gap:14px}
+.sh{display:flex;align-items:center;gap:14px;border-bottom:2px solid #141b26;padding-bottom:10px}
+.sh .no{flex:none;width:44px;height:44px;border-radius:50%;background:#0a5fd0;color:#fff;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center}
+.sh .for{margin-left:auto;flex:none;font-size:13px;font-weight:700;color:#a34a08;background:#fff6ec;border:1px solid #f2c9a4;border-radius:999px;padding:2px 12px}
+.sl{margin:0;color:#26324a;font-size:15.5px}
+.q{border:1.5px solid #dbe7f7;border-radius:16px;padding:16px 18px;background:#fbfdff;display:flex;flex-direction:column;gap:10px}
+.q.sub{margin-left:22px;background:#fff}
+.q.err{border-color:#c0392b;background:#fff8f6}
+.qt{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17.5px;line-height:1.45}
+.qt small{font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:12.5px;color:#fff;background:#c0392b;border-radius:6px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.qn{margin:-4px 0 0;font-size:14px;color:#4a5568}
+.told{align-self:flex-start;font-size:13px;font-weight:700;color:#a34a08;background:#fff6ec;border-left:4px solid #f2650c;border-radius:6px;padding:2px 10px}
+.msg{display:none;margin:0;font-size:14px;font-weight:700;color:#c0392b}
+.q.err .msg{display:block}
+.hd{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17.5px;margin:6px 0 -4px;display:flex;align-items:center;gap:10px}
+.hd::before{content:"";width:6px;height:22px;border-radius:3px;background:#0a5fd0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{cursor:pointer;border:2px solid #c3d2e4;background:#fff;border-radius:999px;padding:6px 16px;font-size:15.5px;font-weight:700;line-height:1.5;color:#1f2a3d;transition:background .12s,border-color .12s}
+.chip:hover{border-color:#0a5fd0;background:#f3f8ff}
+.chip[aria-pressed="true"]{background:#0a5fd0;border-color:#0a5fd0;color:#fff}
+.chip.multi[aria-pressed="true"]::before{content:"✓";margin-right:6px}
+.chip.unk{border-style:dashed;color:#4a5568}
+.chip.unk[aria-pressed="true"]{background:#4a5568;border-color:#4a5568;border-style:solid;color:#fff}
+.chip:focus-visible,.bar a:focus-visible,.btn:focus-visible,.mx label:focus-within,.col:focus-visible{outline:3px solid #f2650c;outline-offset:2px}
+.inp,.ta{width:100%;border:2px solid #c3d2e4;border-radius:12px;padding:9px 14px;font-size:16px;background:#fff}
+.ta{min-height:92px;resize:vertical;line-height:1.6}
+.inp:focus,.ta:focus{outline:none;border-color:#0a5fd0;box-shadow:0 0 0 3px rgba(10,95,208,.15)}
+.inp::placeholder,.ta::placeholder{color:#8795a8;font-weight:500}
+#who{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#who>.sh,#who>#q_role{grid-column:1/3}
+/* 工程 */
+.lg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.lg div{background:#f3f7fb;border-radius:12px;padding:8px 10px;font-size:13px;color:#26324a;line-height:1.5}
+.lg b{display:block;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:15px;color:#141b26}
+.st{position:relative;border:2px solid #dbe7f7;border-radius:16px;padding:12px 14px 12px 30px;background:#fff;display:grid;grid-template-columns:96px 1fr;gap:7px 10px;align-items:center;margin-left:16px}
+.st .n{position:absolute;left:-18px;top:14px;width:36px;height:36px;border-radius:50%;background:#94a8bf;color:#fff;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff}
+.st .nm{grid-column:1/3;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:18px;line-height:1.4}
+.st .rl{font-size:13.5px;font-weight:700;color:#4a5568}
+.st .chip{padding:3px 11px;font-size:14px;border-width:1.5px}
+.st .chips{gap:6px}
+.st.in{border-color:#0a5fd0}.st.in .n{background:#0a5fd0}
+.st.out{border-color:#b4571f;background:#fffaf5}.st.out .n{background:#b4571f}
+.st.none{border-style:dashed;background:#f8fafc}
+.st:not(:last-of-type)::after{content:"";position:absolute;left:-1.5px;bottom:-16px;width:3px;height:14px;background:#94a8bf}
+.steps{display:flex;flex-direction:column;gap:14px}
+/* 表 */
+.mx{width:100%;border-collapse:separate;border-spacing:0;font-size:15px}
+.mx th{font-size:13px;font-weight:700;color:#26324a;padding:6px 2px;line-height:1.4;vertical-align:bottom;border-bottom:2px solid #cfdbe8;background:#fbfdff;white-space:pre-line;word-break:keep-all}
+.mx th:not(:first-child){width:86px}
+.mx th:first-child{text-align:left}
+.mx td{padding:0;border-bottom:1px solid #e3eaf1;text-align:center}
+.mx td:first-child{text-align:left;padding:9px 8px 9px 2px;font-weight:700;line-height:1.5}
+.mx td:first-child .told{display:inline-block;margin-left:6px;font-size:12px;padding:0 8px;vertical-align:1px}
+.mx label{display:flex;align-items:center;justify-content:center;cursor:pointer;height:46px;border-radius:10px}
+.mx label:hover{background:#eef5ff}
+.mx input{position:absolute;opacity:0;pointer-events:none}
+.mx label i{width:24px;height:24px;border-radius:50%;border:2px solid #a9bbd0;background:#fff;display:block;position:relative}
+.mx input:checked+i{border-color:#0a5fd0;background:#0a5fd0;box-shadow:inset 0 0 0 4px #fff}
+.mx tr:hover td:first-child{color:#0a5fd0}
+/* 右の図 */
+.side{position:sticky;top:64px;max-height:calc(100vh - 72px);overflow:auto;border:1.5px solid #d4e5fb;border-radius:20px;padding:14px 16px;box-shadow:0 14px 34px rgba(5,40,110,.07);display:flex;flex-direction:column;gap:8px;background:#fff}
+.side h3{margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17px}
+.side .sm{margin:0;font-size:13px;color:#4a5568;line-height:1.55}
+.key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;font-weight:700;color:#26324a}
+.key span{display:flex;align-items:center;gap:5px}
+.key i{width:12px;height:12px;border-radius:3px}
+.cols{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;height:112px;border-bottom:2px solid #cfdbe8;padding-top:16px;position:relative}
+.cols .ph{position:absolute;inset:16px 0 0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:700;color:#8795a8;line-height:1.6}
+.col{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;outline-offset:1px}
+.col b{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:12.5px;line-height:1.2;color:#26324a}
+.col i{display:block;width:100%;max-width:16px;border-radius:4px 4px 0 0;background:#a9b8ca}
+.col.in i{background:#0a5fd0}.col.out i{background:#b4571f}
+.col:hover i,.col:focus i{filter:brightness(1.15)}
+.col .tip{display:none;position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);z-index:5;background:#141b26;color:#fff;font-size:12px;font-weight:700;line-height:1.5;padding:4px 8px;border-radius:6px;white-space:nowrap;pointer-events:none}
+.col:nth-child(-n+4) .tip{left:0;transform:none}.col:nth-last-child(-n+4) .tip{left:auto;right:0;transform:none}
+.col:hover .tip,.col:focus .tip{display:block}
+.xs{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:-4px}
+.xs span{position:relative;justify-self:center;width:21px;height:21px;border-radius:6px;border:1.5px solid #cbd6e3;background:#fff;color:#4a5568;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:13px;line-height:18px;text-align:center}
+.xs span.in{background:#0a5fd0;border-color:#0a5fd0;color:#fff}
+.xs span.out{background:#b4571f;border-color:#b4571f;color:#fff}
+.xs span.none{border-style:dashed;color:#a9b8ca}
+.xs span.redo::after{content:"";position:absolute;right:-5px;top:-5px;width:9px;height:9px;border-radius:50%;background:#c0392b;box-shadow:0 0 0 2px #fff}
+.ct{margin:4px 0 0;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:14.5px}
+.nl{list-style:none;margin:2px 0 0;padding:0;columns:2;column-gap:10px;font-size:12.5px;font-weight:700;color:#26324a;line-height:1.75}
+.nl li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nl em{font-style:normal;display:inline-block;width:18px;font-family:'Barlow Semi Condensed',sans-serif;font-size:14px;color:#4a5568}
+.cn{margin:0;font-size:11.5px;color:#4a5568;line-height:1.5}
+.sts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sts div{background:#f3f7fb;border-radius:12px;padding:7px 10px}
+.sts span{display:block;font-size:12px;font-weight:700;color:#4a5568;line-height:1.4}
+.sts b{font-family:'Barlow Semi Condensed','Zen Kaku Gothic New',sans-serif;font-weight:700;font-size:26px;line-height:1.15;color:#141b26}
+.sts b small{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:12.5px;margin-left:2px}
+.sts .w{grid-column:1/3}.sts .w b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:15px;line-height:1.4;display:block}
+/* 送信 */
+.send{background:#f3f7fb;border-radius:22px;padding:26px 28px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:70px;margin-top:44px}
+.send p{margin:0;color:#26324a;font-size:15.5px}
+.btns{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn{cursor:pointer;border:0;display:inline-flex;align-items:center;justify-content:center;height:60px;padding:0 44px;border-radius:999px;background:linear-gradient(90deg,#ffa53f,#f2650c);box-shadow:0 12px 28px rgba(242,101,12,.32);color:#fff;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:19px}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn.sec2{height:48px;padding:0 24px;background:#fff;color:#0a5fd0;border:2px solid #0a5fd0;box-shadow:none;font-size:15.5px}
+.pp{font-size:13.5px;color:#4a5568}.pp a{color:#0a5fd0}
+.hp{position:absolute;left:-9999px}
+.done{display:none;background:#fff;border:2px solid #2f855a;border-radius:16px;padding:16px 18px}
+.done b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:19px;color:#2f855a;display:block}
+.fail{display:none;background:#fff8f6;border:2px solid #c0392b;border-radius:16px;padding:16px 18px}
+.fail b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17px;color:#c0392b;display:block}
+.fail a{color:#0a5fd0}
+.pv{display:none;font-size:13.5px;font-weight:700;color:#a34a08;background:#fff6ec;border-radius:10px;padding:6px 12px}
+footer{display:flex;justify-content:space-between;font-size:13.5px;color:#4a5568;border-top:1px solid #e3eaf1;padding-top:14px;margin-top:44px}
+footer b{color:#141b26}
+noscript p{background:#fff8f6;border:2px solid #c0392b;border-radius:12px;padding:12px 16px;font-weight:700}
+@media (max-width:1000px){
+ .page{padding:22px 18px 32px}
+ h1{font-size:32px}h2{font-size:23px}
+ .hero,.wrap{grid-template-columns:1fr}
+ .guide{grid-template-columns:1fr 1fr}
+ .bar{margin:22px -18px 0;padding:8px 18px;overflow-x:auto}
+ .bar a span{display:none}.bar a{padding:3px}
+ .side{position:static;max-height:none}
+ .lg{grid-template-columns:1fr 1fr}
+ .st{grid-template-columns:1fr}.st .nm{grid-column:auto}
+ .mx{font-size:13.5px}.mx th{font-size:11.5px}
+ .q.sub{margin-left:0}
+ #who{grid-template-columns:1fr}#who>.sh,#who>#q_role{grid-column:auto}
+}
+@media print{
+ body{background:#fff}.page{max-width:none;padding:0}
+ .bar,.btns,.pp,.pv,.guide{display:none}
+ .wrap{grid-template-columns:1fr}.side{position:static;max-height:none;box-shadow:none;break-inside:avoid}
+ .q,.st{break-inside:avoid}
+ .sec{break-before:auto}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header><img src="/images/lorenics-logo.png" alt="ロアニクス株式会社" width="120" height="28"><span>ヒアリングシート</span></header>
+
+<section class="hero">
+  <div>
+    <div class="kicker"><i></i>1月の初回ミーティングに向けて</div>
+    <h1>業務フローの<br>ヒアリングシート</h1>
+    <p class="lead">12月2日のお打ち合わせで決まった進め方に沿って、今の業務の流れと、各工程で使っている時間を伺います。選ぶだけの設問が中心です。</p>
+  </div>
+  <div class="top">
+    <span class="lab">ご回答の使い道</span>
+    <div class="use"><svg viewBox="0 0 48 48" fill="none" stroke="#0a5fd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="12" height="9" rx="2"/><rect x="32" y="8" width="12" height="9" rx="2"/><rect x="18" y="31" width="12" height="9" rx="2"/><path d="M16 12.5h16M38 17v7H24v7"/></svg><div><em>STEP 1</em><b>業務フローを1枚の図にします</b></div></div>
+    <i class="arrow"></i>
+    <div class="use"><svg viewBox="0 0 48 48" fill="none" stroke="#0a5fd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="12"/><path d="M29 29l12 12"/><path d="M14 22l4-6 4 5 4-7" stroke="#c0392b"/></svg><div><em>STEP 2</em><b>時間がかかっている所を数字で出します</b></div></div>
+    <i class="arrow"></i>
+    <div class="use last"><svg viewBox="0 0 48 48" fill="none" stroke="#f2650c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36"/><rect x="10" y="26" width="7" height="14" fill="#fde3cf"/><rect x="21" y="18" width="7" height="22" fill="#fde3cf"/><rect x="32" y="9" width="7" height="31" fill="#f2650c"/></svg><div><em>STEP 3</em><b>初回ミーティングで、最初に取り組む所を決めます</b></div></div>
+  </div>
+</section>
+
+<section class="guide" aria-label="ご記入にあたって">
+  <div class="gd"><b>分かる所だけで構いません</b><p>空欄のまま送信できます。</p></div>
+  <div class="gd"><b>「わからない」も大事な回答です</b><p>章の最後に、詳しい方のお名前だけご記入ください。</p></div>
+  <div class="gd"><b>途中で閉じても続きから</b><p>同じパソコンの同じブラウザで開くと、入力が残っています。</p></div>
+  <div class="gd"><b>ほかの方にお願いするとき</b><p>このページのアドレスをそのままお渡しください。お一人ずつ送信できます。</p></div>
+</section>
+
+<noscript><p>このページは、ブラウザのJavaScriptを有効にしてご利用ください。</p></noscript>
+
+<nav class="bar" id="bar" aria-label="章の一覧"></nav>
+
+<div class="wrap">
+  <div class="main" id="main"></div>
+  <aside class="side" aria-label="ご回答からできる図">
+    <h3>ご回答からできる図</h3>
+    <p class="sm">「2 業務の流れ」で担当と時間を選ぶと、図ができていきます。</p>
+    <div class="key"><span><i style="background:#0a5fd0"></i>社内</span><span><i style="background:#b4571f"></i>外部に依頼</span><span><i style="background:#fff;border:1.5px solid #cbd6e3"></i>未回答</span><span><i style="background:#c0392b;border-radius:50%;width:9px;height:9px"></i>やり直しあり</span></div>
+    <p class="ct">工程ごとに使った時間（日）</p>
+    <div class="cols" id="cols" role="img" aria-label="工程ごとに使った時間の縦棒グラフ"></div>
+    <div class="xs" id="xs" aria-hidden="true"></div>
+    <ol class="nl" id="nl"></ol>
+    <div class="sts" id="sts"></div>
+    <p class="cn">※選んだ幅の中央の値で描いた参考の図です（2週間以上は10日）。</p>
+  </aside>
+</div>
+
+<section class="send" id="send">
+  <h2>送信</h2>
+  <p>ご回答は、貴社へのご支援のために使います。送信した後も、同じパソコンで内容を直して送り直せます。</p>
+  <input class="hp" type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="pv" id="pv">このページは見本です。送信ボタンを押しても、回答は送られません。</p>
+  <div class="btns">
+    <button type="button" class="btn" id="go">回答を送信する</button>
+    <button type="button" class="btn sec2" id="pr">控えを印刷・PDFで保存する</button>
+  </div>
+  <p class="pp"><a href="https://lorenics.com/privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a></p>
+  <div class="done" id="done" role="status"><b>送信しました。ありがとうございます。</b><span>内容を確認し、1月の初回ミーティングまでに業務フローの図にまとめます。</span></div>
+  <div class="fail" id="fail" role="alert"><b>送信できませんでした。</b><span>通信の状況をご確認のうえ、もう一度お試しください。うまくいかない場合は、下のボタンで回答をコピーし、<a href="mailto:nishihara.kento@lorenics.co.jp?subject=%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%BC%E3%83%88%E3%81%AE%E5%9B%9E%E7%AD%94">nishihara.kento@lorenics.co.jp</a> 宛てのメールに貼り付けてお送りください。</span><div class="btns" style="margin-top:10px"><button type="button" class="btn sec2" id="cp">回答をコピーする</button></div></div>
+</section>
+
+<footer><b>ロアニクス株式会社</b><span>大阪市中央区南船場3-2-22 おおきに南船場ビル205</span></footer>
+</div>
+
+<script>
+(function(){
+'use strict';
+var STORE='lorenics-hearing-valwc5beb8';
+var ENDPOINT='https://api.web3forms.com/submit';
+var ACCESS='35a54cac-ba46-4df4-822a-b2da46f7cc64';
+var LIVE=/(^|\.)lorenics\.com$/.test(location.hostname);
+
+var STEPS=[
+ ['引き合い・お客様との打ち合わせ','引き合い・打ち合わせ'],
+ ['仕様決め','仕様決め'],
+ ['お客様への仕様確認','仕様確認'],
+ ['機械の設計','機械の設計'],
+ ['電気の設計（回路図）','電気の設計'],
+ ['制御盤の製作','制御盤の製作'],
+ ['ソフトの作成（PLC・タッチパネル）','ソフトの作成'],
+ ['組立・配線','組立・配線'],
+ ['社内での動作確認（仮組み）','社内での動作確認'],
+ ['出荷・据付','出荷・据付'],
+ ['現地での調整','現地での調整'],
+ ['納品後の対応（メンテナンス・トラブル）','納品後の対応']
+];
+var WHO=[['me','ご自身','in'],['in','社内のほかの方','in'],['out','外部に依頼','out'],['none','この工程はなし','none'],['unk','わからない','']];
+var TIME=[['h','半日以内',0.5,'0.5'],['d1','1〜2日',1.5,'1.5'],['d4','3〜5日',4,'4'],['w1','1〜2週間',7.5,'7.5'],['w2','2週間以上',10,'10+'],['unk','わからない',null,'']];
+var TAGS=[['find','探す','過去の資料や図面を探した'],['copy','書き写す','同じ内容を別の書式に打ち直した'],['redo','やり直し','作り直しや手戻りがあった'],['ask','聞く・教える','分かる方に聞いた、または教えた'],['wait','待つ','返事や部品を待って止まった']];
+var OUT=['電気の設計（回路図）','制御盤の製作','PLCのソフト','タッチパネルの画面','機械の設計','現地での調整','その他'];
+
+var S=[
+{id:'who',title:'ご記入者',qs:[
+ {k:'company',t:'text',q:'会社名',ac:'organization'},
+ {k:'name',t:'text',q:'お名前',req:1,ac:'name'},
+ {k:'role',t:'multi',q:'ご担当の業務',n:'当てはまるものをすべて選んでください。',o:['営業・お客様との打ち合わせ','仕様決め','機械の設計','電気の設計','ソフト','組立・配線','出荷・納品','メンテナンス','その他']}
+]},
+{id:'s1',no:1,title:'直近の1台',nav:'直近の1台',lead:'普段のやり方ではなく、直近で出荷・納品した1台を思い浮かべてお答えください。実際の1台をたどると、流れと時間が正確に出ます。',qs:[
+ {k:'unit_type',t:'single',q:'その1台は、どれに近いですか',o:['標準機（仕様は標準のまま）','標準機に付帯設備や連動を足したもの','特注機','改造機・テスト機']},
+ {k:'unit_lead',t:'single',q:'受注から納品までの期間',o:['1か月以内','1〜2か月','2〜3か月','3〜6か月','6か月以上','わからない']},
+ {k:'unit_plc',t:'single',q:'その1台のPLCのメーカー',told:'11月に「基本は三菱、お客様のご指定でキーエンス」と伺いました',o:['三菱','キーエンス','その他','わからない']}
+]},
+{id:'s2',no:2,title:'業務の流れ',nav:'業務の流れ',lead:'その1台について、工程ごとに「担当」「使った時間」「当てはまること」を選んでください。時間は、その工程で作業した時間の合計です。おおよそで構いません。',expert:1,qs:[
+ {t:'flow'},
+ {k:'between',t:'area',q:'12の工程に入っていない作業で、どなたかが拾っているものはありますか',ph:'例：外部の方との日程の調整、お客様からの追加のご要望の取りまとめ'},
+ {k:'firstcall',t:'text',q:'問題が起きたとき、まず呼ばれる方はどなたですか',n:'お名前だけで構いません。'}
+]},
+{id:'s3',no:3,title:'仕様決め',nav:'仕様決め',who:'仕様決めが分かる方に',lead:'12月2日のお打ち合わせで、最初に取り組むテーマとして伺った所です。',expert:1,qs:[
+ {k:'spec_tool',t:'multi',q:'仕様を決めるとき、いま何を使っていますか',o:['決まった書式','過去の案件の資料','手書きのメモ','メールのやり取り','担当の方の頭の中','その他']},
+ {k:'spec',t:'matrix',q:'お客様に確認する項目は、いまどうなっていますか',n:'項目ごとに、いちばん近いものを1つ選んでください。',cols:['毎回確認\nしている','案件に\nよる','確認して\nいない','分かる方が\n限られる'],rows:[
+  ['power','電源（電圧・容量）','12月2日に伺いました'],['air','エア（要否・圧力・量）','12月2日に伺いました'],['space','設置場所の広さ・搬入の経路'],['liquid','処理する液の種類・流量'],['sludge','スラッジ（削りかす）の種類・量'],['link','相手の機械との連動（信号のやり取り）'],['maker','PLC・タッチパネルのメーカーのご指定'],['safety','安全に関わる仕様（非常停止・カバーなど）'],['user','操作する方・メンテナンスする方'],['insp','立会い検査の有無・納期']]},
+ {k:'spec_people',t:'single',q:'仕様を決められる方は、何名ですか',o:['1名','2名','3名以上','わからない']},
+ {k:'spec_redo',t:'single',q:'直近1年で、聞き漏れや決め忘れが原因の手戻りは何回ありましたか',o:['0回','1〜2回','3〜5回','6回以上','わからない']},
+ {t:'head',q:'そのうち1件を教えてください'},
+ {k:'case_what',t:'text',sub:1,q:'何を聞いていなかった、または決めていなかったか',ph:'例：設置先の電源の容量'},
+ {k:'case_when',t:'single',sub:1,q:'どの段階で分かりましたか',o:['設計の途中','製作の途中','社内での動作確認','現地','納品後']},
+ {k:'case_cost',t:'single',sub:1,q:'直すのに使った時間',o:['半日以内','1〜2日','3〜5日','1週間以上','わからない']},
+ {k:'spec_change',t:'single',q:'仕様が決まった後に、内容が変わることはありますか',o:['ほぼ毎回','半分くらい','たまに','ほとんどない']}
+]},
+{id:'s4',no:4,title:'外部に依頼している作業',nav:'外部への依頼',lead:'外部に依頼している作業を社内でできるようにしていくために、今の依頼の形を伺います。',expert:1,qs:[
+ {k:'out_what',t:'multi',q:'いま外部に依頼しているもの',o:OUT},
+ {k:'out_give',t:'multi',q:'依頼するとき、何をお渡ししていますか',o:['口頭・電話での説明','メール','仕様書','図面','過去の案件の資料','決まっていない']},
+ {k:'out_back',t:'multi',q:'納品のとき、何が戻ってきますか',n:'ソフトや回路図がデータで手元にあるかどうかで、社内でできる範囲が変わります。',o:['ソフトのデータ（編集できる形）','回路図','操作や動作の説明書','完成品だけ','わからない']},
+ {k:'out_n',t:'single',q:'外部への依頼は、年に何件ほどですか',o:['1〜2件','3〜5件','6〜10件','11件以上','わからない']},
+ {k:'out_yen',t:'single',q:'外部への依頼にかかる費用は、年間でどのくらいですか',o:['100万円未満','100〜300万円','300〜500万円','500〜1,000万円','1,000万円以上','わからない・お答えしにくい']},
+ {k:'out_call',t:'single',q:'直近1年で、納品後の不具合のために外部の方に来ていただいた回数',o:['0回','1〜2回','3〜5回','6回以上','わからない']},
+ {k:'out_wait',t:'single',q:'来ていただくまでに、どのくらい待ちますか',o:['当日〜翌日','2〜3日','1週間ほど','それ以上','わからない']},
+ {k:'out_want',t:'multi',q:'まず社内でできるようにしたい作業',o:OUT}
+]},
+{id:'s5',no:5,title:'トラブルの連絡と記録',nav:'トラブル',lead:'直近で起きたトラブルを1件思い浮かべてお答えください。連絡の届き方と記録の残り方が分かると、手間をかけずに記録を残す仕組みを決められます。',expert:1,qs:[
+ {k:'tr_what',t:'text',q:'どんなトラブルでしたか',ph:'例：ソフトを入れ替えた後から、エラーで止まるようになった'},
+ {k:'tr_via',t:'single',q:'最初の連絡は、何で届きましたか',o:['電話','メール','LINEなどのチャット','訪問したときに聞いた','その他']},
+ {k:'tr_recv',t:'single',q:'連絡を受けたのは、どなたですか',o:['営業の方','技術の方','社長','その他']},
+ {k:'tr_sym',t:'multi',q:'症状は、何で伝わりましたか',o:['言葉の説明だけ','写真','動画','エラー番号や画面の表示','設備から取り出したデータ']},
+ {k:'tr_look',t:'multi',q:'原因を調べるとき、何を見ましたか',o:['ソフト（ラダー）','回路図','取扱説明書','過去のメール','社内の分かる方に聞いた','外部の方に聞いた','現地で実機を見た']},
+ {k:'tr_days',t:'single',q:'解決までの期間',o:['当日','2〜3日','1週間ほど','2週間以上','まだ解決していない']},
+ {k:'tr_log',t:'multi',q:'対応した内容は、いまどこに残っていますか',o:['残っていない','担当の方の頭の中','メール','紙のメモ','Excelなどの一覧','日報・報告書']},
+ {k:'tr_n',t:'single',q:'トラブルの連絡は、月に何件ほどですか',o:['0〜1件','2〜3件','4〜5件','6件以上','わからない']},
+ {k:'tr_hours',t:'single',q:'1件の対応に使う時間（調べる・直す・移動を含む）',o:['1時間以内','半日','1日','2〜3日','それ以上','わからない']}
+]},
+{id:'s6',no:6,title:'資料とデータ',nav:'資料',lead:'資料がデータで残っているかどうかで、標準化やAIの活用に使える材料が決まります。',expert:1,qs:[
+ {k:'doc',t:'matrix',q:'次の資料は、いまどの形で残っていますか',cols:['データで\nある','紙だけ','案件に\nよる','ない','わから\nない'],rows:[['spec','過去の仕様書'],['circuit','回路図'],['plc','PLCのソフト（編集できるデータ）'],['manual','取扱説明書'],['trouble','トラブル対応の記録'],['quote','見積書・部品表'],['cad','機械の図面・3Dデータ']]},
+ {k:'doc_place',t:'multi',q:'保存している場所',o:['社内のサーバー','各自のパソコン','クラウド（Googleドライブなど）','紙のファイル','外部の会社']},
+ {k:'plc_people',t:'single',q:'PLCのソフトを開いて確認できる方は、社内に何名いますか',o:['0名','1名','2〜3名','4名以上','わからない']},
+ {k:'ai_use',t:'single',q:'AIの利用について、いちばん近いもの',o:['会社で契約しているものがある','個人で使っている方がいる','使っていない','わからない']}
+]},
+{id:'s7',no:7,title:'数字',nav:'数字',lead:'費用対効果を出すための数字です。おおよそで構いません。',qs:[
+ {k:'n_eng',t:'single',q:'設計・制御に関わる方の人数',o:['1〜2名','3〜5名','6〜10名','11名以上']},
+ {k:'n_std',t:'single',q:'年間の出荷台数（標準機）',o:['10台以下','11〜30台','31〜50台','51〜100台','101台以上','わからない']},
+ {k:'n_custom',t:'single',q:'年間の出荷台数（特注機・付帯設備のあるもの）',o:['5台以下','6〜10台','11〜20台','21台以上','わからない']},
+ {k:'rate',t:'single',q:'社内で使っている1時間あたりの人件費',n:'決まっていない場合は、1時間4,000円を仮の値として計算します。',o:['3,000円未満','3,000〜4,000円','4,000〜5,000円','5,000円以上','決めていない・わからない']}
+]},
+{id:'s8',no:8,title:'1月の訪問に向けて',nav:'訪問',lead:'現地で実物を拝見すると、書面では出てこない所が分かります。見せていただけるものを教えてください。',qs:[
+ {k:'visit',t:'multi',q:'見せていただけるもの',o:['直近の案件の仕様書','外部に依頼したときのメールや資料','制御盤とソフト','社内での動作確認の様子','トラブル対応の記録','仕様決めの打ち合わせへの同席']},
+ {k:'free',t:'area',q:'そのほか、お伝えいただけることがあればご記入ください'}
+]}
+];
+
+/* ---- 保存 ---- */
+var A={};
+try{A=JSON.parse(localStorage.getItem(STORE)||'{}')||{};}catch(e){A={};}
+var saveT=null;
+function save(){
+ clearTimeout(saveT);
+ saveT=setTimeout(function(){try{localStorage.setItem(STORE,JSON.stringify(A));}catch(e){}},200);
+ progress();
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+function isUnk(l){return l.indexOf('わからない')>=0;}
+
+/* ---- 部品 ---- */
+function chipGroup(key,opts,multi,small,onchange){
+ var box=el('div','chips');box.setAttribute('role','group');
+ opts.forEach(function(o){
+  var val=Array.isArray(o)?o[0]:o,lab=Array.isArray(o)?o[1]:o;
+  var b=el('button','chip'+(multi?' multi':'')+(isUnk(lab)?' unk':''),lab);
+  b.type='button';
+  function on(){return multi?(A[key]||[]).indexOf(val)>=0:A[key]===val;}
+  b.setAttribute('aria-pressed',on()?'true':'false');
+  b.addEventListener('click',function(){
+   if(multi){var a=(A[key]||[]).slice(),i=a.indexOf(val);if(i>=0)a.splice(i,1);else a.push(val);if(a.length)A[key]=a;else delete A[key];}
+   else{if(A[key]===val)delete A[key];else A[key]=val;}
+   Array.prototype.forEach.call(box.children,function(c){c.setAttribute('aria-pressed',c._on()?'true':'false');});
+   save();if(onchange)onchange();
+  });
+  b._on=on;box.appendChild(b);
+ });
+ return box;
+}
+function textInput(q,area){
+ var i=el(area?'textarea':'input',area?'ta':'inp');
+ if(!area)i.type='text';
+ i.id='f_'+q.k;if(q.ph)i.placeholder=q.ph;if(q.ac)i.autocomplete=q.ac;
+ i.value=A[q.k]||'';
+ i.addEventListener('input',function(){var v=i.value.trim();if(v)A[q.k]=i.value;else delete A[q.k];save();var c=i.closest('.q');if(c)c.classList.remove('err');});
+ return i;
+}
+function qCard(q){
+ var c=el('div','q'+(q.sub?' sub':''));c.id='q_'+q.k;
+ var t=el(q.t==='text'||q.t==='area'?'label':'div','qt',q.q);
+ if(q.t==='text'||q.t==='area')t.htmlFor='f_'+q.k;
+ if(q.req){t.appendChild(el('small','','必須'));}
+ c.appendChild(t);
+ if(q.told)c.appendChild(el('span','told',q.told));
+ if(q.n)c.appendChild(el('p','qn',q.n));
+ if(q.t==='single'||q.t==='multi')c.appendChild(chipGroup(q.k,q.o,q.t==='multi'));
+ else if(q.t==='text'||q.t==='area')c.appendChild(textInput(q,q.t==='area'));
+ else if(q.t==='matrix')c.appendChild(matrix(q));
+ if(q.req)c.appendChild(el('p','msg','お名前をご記入ください。'));
+ return c;
+}
+function matrix(q){
+ var tb=el('table','mx'),tr=el('tr');
+ tr.appendChild(el('th','','項目'));
+ q.cols.forEach(function(c){var th=el('th','',c);th.scope='col';tr.appendChild(th);});
+ var th0=el('thead');th0.appendChild(tr);tb.appendChild(th0);
+ var body=el('tbody');
+ q.rows.forEach(function(r){
+  var key=q.k+'__'+r[0],row=el('tr'),td=el('td','',r[1]);
+  if(r[2])td.appendChild(el('span','told',r[2]));
+  row.appendChild(td);
+  q.cols.forEach(function(c){
+   var d=el('td'),lb=el('label'),inp=el('input');
+   var cv=c.replace('\n','');inp.type='radio';inp.name=key;inp.value=cv;inp.checked=A[key]===cv;
+   inp.setAttribute('aria-label',r[1]+'：'+cv);
+   inp.addEventListener('click',function(){ if(A[key]===cv){delete A[key];inp.checked=false;}else{A[key]=cv;} save(); });
+   lb.appendChild(inp);lb.appendChild(el('i'));d.appendChild(lb);row.appendChild(d);
+  });
+  body.appendChild(row);
+ });
+ tb.appendChild(body);return tb;
+}
+function whoClass(v){for(var i=0;i<WHO.length;i++)if(WHO[i][0]===v)return WHO[i][2];return '';}
+function flow(){
+ var f=document.createDocumentFragment();
+ var lg=el('div','lg');
+ TAGS.forEach(function(t){var d=el('div');d.appendChild(el('b','',t[1]));d.appendChild(document.createTextNode(t[2]));lg.appendChild(d);});
+ var hd=el('div','hd','「当てはまること」の意味');f.appendChild(hd);f.appendChild(lg);
+ var wrap=el('div','steps');
+ STEPS.forEach(function(s,i){
+  var n=i+1,c=el('div','st');c.id='st'+n;
+  c.appendChild(el('span','n',String(n)));
+  c.appendChild(el('span','nm',s[0]));
+  function paint(){c.className='st '+whoClass(A['f'+n+'_who']);draw();}
+  c.appendChild(el('span','rl','担当'));c.appendChild(chipGroup('f'+n+'_who',WHO.map(function(w){return [w[0],w[1]];}),false,true,paint));
+  c.appendChild(el('span','rl','使った時間'));c.appendChild(chipGroup('f'+n+'_time',TIME.map(function(w){return [w[0],w[1]];}),false,true,draw));
+  c.appendChild(el('span','rl','当てはまること'));c.appendChild(chipGroup('f'+n+'_tags',TAGS.map(function(w){return [w[0],w[1]];}),true,true,draw));
+  c.className='st '+whoClass(A['f'+n+'_who']);
+  wrap.appendChild(c);
+ });
+ f.appendChild(wrap);return f;
+}
+
+/* ---- 組み立て ---- */
+var main=document.getElementById('main'),bar=document.getElementById('bar');
+S.forEach(function(s){
+ var sec=el('section','sec');sec.id=s.id;
+ var sh=el('div','sh');
+ if(s.no)sh.appendChild(el('span','no',String(s.no)));
+ sh.appendChild(el('h2','',s.title));
+ if(s.who)sh.appendChild(el('span','for',s.who));
+ sec.appendChild(sh);
+ if(s.lead)sec.appendChild(el('p','sl',s.lead));
+ s.qs.forEach(function(q){
+  if(q.t==='flow')sec.appendChild(flow());
+  else if(q.t==='head')sec.appendChild(el('div','hd',q.q));
+  else sec.appendChild(qCard(q));
+ });
+ if(s.expert){
+  var eq={k:s.id+'_expert',t:'text',q:'この章について、もっと詳しい方がいればお名前を教えてください'};
+  s.qs.push(eq);sec.appendChild(qCard(eq));
+ }
+ main.appendChild(sec);
+ if(s.no){var a=el('a');a.href='#'+s.id;a.id='nav_'+s.id;a.appendChild(el('i','',String(s.no)));a.appendChild(el('span','',s.nav||s.title));bar.appendChild(a);}
+});
+var sv=el('span','save');sv.id='sv';bar.appendChild(sv);
+
+/* ---- 進み具合 ---- */
+function answered(q){
+ if(q.t==='flow'){var n=0;for(var i=1;i<=12;i++)if(A['f'+i+'_who'])n++;return n;}
+ if(q.t==='matrix'){var m=0;q.rows.forEach(function(r){if(A[q.k+'__'+r[0]])m++;});return m;}
+ if(q.t==='head')return 0;
+ var v=A[q.k];return (Array.isArray(v)?v.length:v)?1:0;
+}
+function progress(){
+ var total=0;
+ S.forEach(function(s){var n=0;s.qs.forEach(function(q){n+=answered(q);});total+=n;var a=document.getElementById('nav_'+s.id);if(a)a.className=n?'on':'';});
+ var e=document.getElementById('sv');e.textContent='';
+ e.appendChild(el('b','',String(total)));e.appendChild(document.createTextNode('項目に回答済み・自動で保存'));
+}
+
+/* ---- 右の図 ---- */
+var cols=document.getElementById('cols'),xs=document.getElementById('xs'),sts=document.getElementById('sts'),nl=document.getElementById('nl');
+STEPS.forEach(function(st,i){var li=el('li');li.appendChild(el('em','',String(i+1)));li.appendChild(document.createTextNode(st[1]));nl.appendChild(li);});
+function timeOf(v){for(var i=0;i<TIME.length;i++)if(TIME[i][0]===v)return TIME[i];return null;}
+function whoLabel(v){for(var i=0;i<WHO.length;i++)if(WHO[i][0]===v)return WHO[i][1];return '';}
+function draw(){
+ cols.textContent='';xs.textContent='';sts.textContent='';
+ var max=0,outN=0,redoN=0,top=null,any=false,D=[];
+ STEPS.forEach(function(s,i){
+  var n=i+1,w=A['f'+n+'_who'],wc=whoClass(w),t=timeOf(A['f'+n+'_time']);
+  var days=(t&&t[2]!=null&&wc!=='none')?t[2]:null;
+  if(days!=null){any=true;if(days>max)max=days;if(!top||days>top[1])top=[s[1],days];}
+  D.push([n,s[1],w,wc,t,days,(A['f'+n+'_tags']||[]).indexOf('redo')>=0]);
+ });
+ if(!any)cols.appendChild(el('div','ph','担当と時間を選ぶと、ここに棒が立ちます'));
+ D.forEach(function(d){
+  if(d[3]==='out')outN++;
+  if(d[6])redoN++;
+  var c=el('div','col '+d[3]);c.tabIndex=0;
+  if(d[5]!=null)c.appendChild(el('b','',d[4][3]));
+  var bar2=el('i');bar2.style.height=(d[5]!=null&&max?Math.max(4,Math.round(d[5]/max*78)):0)+'px';c.appendChild(bar2);
+  var tip=d[0]+' '+d[1]+'：'+(d[5]!=null?d[4][1]:'時間は未回答')+(d[2]?'（'+whoLabel(d[2])+'）':'')+(d[6]?'・やり直しあり':'');
+  c.appendChild(el('span','tip',tip));c.setAttribute('aria-label',tip);
+  cols.appendChild(c);
+  xs.appendChild(el('span',d[3]+(d[6]?' redo':''),String(d[0])));
+ });
+ function stat(lab,val,unit,wide){var d=el('div',wide?'w':'');d.appendChild(el('span','',lab));var b=el('b','',val);if(unit)b.appendChild(el('small','',unit));d.appendChild(b);sts.appendChild(d);}
+ stat('外部に依頼',String(outN),'工程');
+ stat('やり直しあり',String(redoN),'工程');
+ stat('いちばん時間を使った工程',top?top[0]:'―','',true);
+}
+
+/* ---- 送信 ---- */
+function val(k){var v=A[k];if(Array.isArray(v))return v.join('、');return v||'―';}
+function labelOf(list,v){for(var i=0;i<list.length;i++)if(list[i][0]===v)return list[i][1];return '―';}
+function buildText(){
+ var L=[];
+ S.forEach(function(s){
+  L.push('');L.push('【'+(s.no?s.no+' ':'')+s.title+'】');
+  s.qs.forEach(function(q){
+   if(q.t==='flow'){
+    STEPS.forEach(function(st,i){var n=i+1,tg=(A['f'+n+'_tags']||[]).map(function(x){return labelOf(TAGS,x);}).join('、')||'―';
+     L.push(n+' '+st[0]+'｜担当：'+labelOf(WHO,A['f'+n+'_who'])+'｜時間：'+labelOf(TIME,A['f'+n+'_time'])+'｜当てはまること：'+tg);});
+   }else if(q.t==='matrix'){
+    L.push('■ '+q.q);q.rows.forEach(function(r){L.push('　・'+r[1]+'：'+(A[q.k+'__'+r[0]]||'―'));});
+   }else if(q.t==='head'){L.push('■ '+q.q);
+   }else{L.push((q.sub?'　・':'■ ')+q.q+'：'+val(q.k));}
+  });
+ });
+ return L.join('\n').trim();
+}
+var go=document.getElementById('go'),done=document.getElementById('done'),fail=document.getElementById('fail');
+if(!LIVE)document.getElementById('pv').style.display='inline-block';
+go.addEventListener('click',function(){
+ done.style.display='none';fail.style.display='none';
+ if(!(A.name||'').trim()){var c=document.getElementById('q_name');c.classList.add('err');c.scrollIntoView({block:'center'});document.getElementById('f_name').focus();return;}
+ if(document.getElementById('hp').value)return;
+ if(!LIVE){done.style.display='block';return;}
+ go.disabled=true;go.textContent='送信しています';
+ var payload={access_key:ACCESS,subject:'【ヒアリングシート】ご回答が届きました（'+(A.company?A.company+' ':'')+A.name+'様）',from_name:'ロアニクス株式会社 ヒアリングシート',name:A.name,company:A.company||'',message:buildText(),data:JSON.stringify(A),botcheck:''};
+ fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+ .then(function(r){return r.json();})
+ .then(function(j){if(j&&j.success){done.style.display='block';}else{fail.style.display='block';}})
+ .catch(function(){fail.style.display='block';})
+ .then(function(){go.disabled=false;go.textContent='回答を送信する';});
+});
+document.getElementById('pr').addEventListener('click',function(){window.print();});
+document.getElementById('cp').addEventListener('click',function(){
+ var t=buildText(),b=this;
+ function ok(){b.textContent='コピーしました';setTimeout(function(){b.textContent='回答をコピーする';},2500);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fallback();});}else fallback();
+ function fallback(){var ta=el('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}
+});
+
+progress();draw();
+})();
+</script>
+</body>
+</html>
