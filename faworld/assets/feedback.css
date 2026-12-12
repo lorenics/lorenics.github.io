@@ -9,6 +9,8 @@ body{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:500;color:var(--in
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
 [hidden]{display:none!important}
 .ph{display:inline-block}
+.m{display:none}
+@media (hover:none) and (pointer:coarse){.m{display:block}.d{display:none!important}}
 .bg{position:fixed;inset:0;background:#0a0e13 30% 50%/cover no-repeat}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,19,.86) 0%,rgba(10,14,19,.8) 50%,rgba(10,14,19,.94) 100%)}
 .top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:22px 40px}
@@ -43,6 +45,8 @@ input.bad{border-color:#ffb4a8}
 .how li::before{content:counter(n);flex:none;width:28px;height:28px;border-radius:50%;background:var(--cy);color:#0b2414;font-weight:900;font-size:15px;line-height:28px;text-align:center}
 .how kbd{display:inline-block;min-width:30px;margin:0 3px;padding:1px 8px;font-family:inherit;font-weight:900;font-size:16px;line-height:1.5;text-align:center;color:#fff;border:1.5px solid #9aa7b5;border-bottom-width:3px;border-radius:7px}
 .how .first{margin-top:12px;font-size:15px;color:var(--sub)}
+.tp{margin-top:26px;padding:20px 22px;background:#0f141b;border:1px solid var(--ln);border-radius:14px;font-size:17px;line-height:1.7;color:#fff}
+.tp b{display:block;margin-bottom:4px;font-weight:900;font-size:20px;color:var(--cy)}
 .again{display:inline-block;margin-top:18px;padding:0;border:0;background:none;font-family:inherit;font-weight:700;font-size:16px;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#7b8896;cursor:pointer}
 @media (max-width:820px){
   .top{padding:16px 18px}.brand{font-size:20px}.brand small{font-size:13px;margin-left:8px}
