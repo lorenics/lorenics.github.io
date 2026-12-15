@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>業務フローのヒアリングシート｜ロアニクス株式会社</title>
+<title>東都セパレーター工業株式会社様 業務フローのヒアリングシート｜ロアニクス株式会社</title>
 <meta name="description" content="業務フローのヒアリングシート">
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,12 +46,17 @@ h2{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;font-size:28p
 .bar a i{font-style:normal;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:14px;width:22px;height:22px;border-radius:50%;background:#e3eaf1;color:#26324a;display:flex;align-items:center;justify-content:center}
 .bar a.on{border-color:#0a5fd0;color:#0a5fd0}.bar a.on i{background:#0a5fd0;color:#fff}
 .bar a:hover{background:#f3f7fb}
+.bar a.now{background:#0a5fd0;border-color:#0a5fd0;color:#fff}.bar a.now i{background:#fff;color:#0a5fd0}
+.bar .hint{font-size:13.5px;font-weight:700;color:#8795a8}
+.bar a.add{border-style:dashed;padding:3px 12px;color:#4a5568}
+.bar.many a:not(.add) span{display:none}.bar.many a:not(.add){padding:3px}
 .bar .save{margin-left:auto;padding-left:8px;font-size:13px;font-weight:700;color:#4a5568;white-space:nowrap}
 .bar .save b{font-family:'Barlow Semi Condensed',sans-serif;font-size:20px;color:#0a5fd0;margin-right:2px}
 /* 本文と右の図 */
 .wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:30px;align-items:start;margin-top:28px}
 .main{display:flex;flex-direction:column;gap:44px}
-.sec{scroll-margin-top:70px;display:flex;flex-direction:column;gap:14px}
+.sec{scroll-margin-top:70px;display:none;flex-direction:column;gap:14px}
+.sec.cur{display:flex}
 .sh{display:flex;align-items:center;gap:14px;border-bottom:2px solid #141b26;padding-bottom:10px}
 .sh .no{flex:none;width:44px;height:44px;border-radius:50%;background:#0a5fd0;color:#fff;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center}
 .sh .for{margin-left:auto;flex:none;font-size:13px;font-weight:700;color:#a34a08;background:#fff6ec;border:1px solid #f2c9a4;border-radius:999px;padding:2px 12px}
@@ -63,6 +68,51 @@ h2{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;font-size:28p
 .qt small{font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:12.5px;color:#fff;background:#c0392b;border-radius:6px;padding:1px 8px;margin-left:8px;vertical-align:2px}
 .qn{margin:-4px 0 0;font-size:14px;color:#4a5568}
 .told{align-self:flex-start;font-size:13px;font-weight:700;color:#a34a08;background:#fff6ec;border-left:4px solid #f2650c;border-radius:6px;padding:2px 10px}
+.told.chg::after{content:"（変更あり）";margin-left:6px;color:#0a5fd0}
+/* 伺った内容 */
+.tb{background:#fff6ec;border-left:6px solid #f2650c;border-radius:14px;padding:14px 18px;display:flex;flex-direction:column;gap:8px}
+.tb>b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:16px;color:#a34a08}
+.tb ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.tb li{display:flex;gap:12px;align-items:baseline;font-size:15.5px;font-weight:700;line-height:1.6}
+.tb li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#f2650c;transform:translateY(-2px)}
+.tb li span{flex:1}
+.tb li em{flex:none;font-style:normal;font-size:12.5px;color:#a34a08;background:#fff;border:1px solid #f2c9a4;border-radius:999px;padding:0 10px;white-space:nowrap}
+.tb p{margin:0;font-size:14.5px;color:#26324a}
+.tb .tbl{font-size:14px;font-weight:700;color:#26324a;margin-top:2px}
+.tb .ta{min-height:64px}
+.ub{margin:0;border:1.5px solid #cfe1fb;background:#f3f8ff;border-radius:14px;padding:12px 16px;display:grid;grid-template-columns:158px 1fr;gap:8px 14px;align-items:baseline}
+.ub dt{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:14px;color:#0a5fd0;line-height:1.6}
+.ub dd{margin:0;font-size:15.5px;line-height:1.65}
+.ub dd.k{font-weight:700}
+/* 入口：工程を選ぶ */
+.pick{margin-top:36px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px}
+.fm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 34px}
+.ph{position:relative;cursor:pointer;text-align:left;border:2px solid #c3d2e4;background:#fff;border-radius:16px;padding:12px 14px 12px 56px;display:flex;flex-direction:column;gap:2px;min-height:86px;transition:background .12s,border-color .12s}
+.ph:hover{border-color:#0a5fd0;background:#f3f8ff}
+.ph .n{position:absolute;left:12px;top:13px;width:34px;height:34px;border-radius:50%;background:#e3eaf1;color:#26324a;font-family:'Barlow Semi Condensed','Zen Kaku Gothic New',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.ph b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:18px;line-height:1.4;padding-right:64px}
+.ph .d{font-size:13.5px;color:#4a5568;line-height:1.5}
+.ph em{align-self:flex-start;font-style:normal;font-size:12px;font-weight:700;color:#a34a08;background:#fff6ec;border-left:4px solid #f2650c;border-radius:6px;padding:1px 8px;margin-top:4px}
+.ph[aria-pressed="true"]{border-color:#0a5fd0;background:#f3f8ff}
+.ph[aria-pressed="true"] .n{background:#0a5fd0;color:#fff}
+.ph[aria-pressed="true"]::before{content:"✓ 選択中";position:absolute;right:12px;top:12px;font-size:12.5px;font-weight:700;color:#0a5fd0}
+.ph:not(.all):not(:nth-child(3n))::after{content:"";position:absolute;right:-25px;top:50%;margin-top:-9px;border:9px solid transparent;border-left:11px solid #94a8bf;border-right:0}
+.ph.all{grid-column:1/4;min-height:0}
+.ph:focus-visible{outline:3px solid #f2650c;outline-offset:2px}
+.msg2{display:none;margin:0;font-size:14.5px;font-weight:700;color:#c0392b}
+.pick.err .msg2{display:block}.pick.err .ph{border-color:#c0392b}
+.empty{border:2px dashed #c3d2e4;border-radius:16px;padding:30px;text-align:center;color:#4a5568;font-weight:700}
+.nx{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px}
+.nx .btn{height:52px;padding:0 30px;font-size:16.5px}
+.nx .btn.sec2{height:48px;padding:0 22px;font-size:15px}
+.askr{display:flex;flex-direction:column;gap:10px}
+.askr .lb{font-size:13.5px;font-weight:700;color:#26324a}
+.ask .chip{padding:3px 12px;font-size:14px;border-width:1.5px}
+/* 依頼の文面 */
+.ask{display:grid;grid-template-columns:1fr 1.35fr;gap:22px;align-items:start;margin-top:14px;background:#f3f7fb;border-radius:16px;padding:16px 18px}
+.ask b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:16px;line-height:1.4}
+.ask p{margin:6px 0 12px;font-size:14.5px;color:#26324a;line-height:1.6}
+.ask .ta{min-height:0;height:268px;font-size:14px;line-height:1.65;resize:none}
 .msg{display:none;margin:0;font-size:14px;font-weight:700;color:#c0392b}
 .q.err .msg{display:block}
 .hd{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:17.5px;margin:6px 0 -4px;display:flex;align-items:center;gap:10px}
@@ -80,14 +130,12 @@ h2{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;font-size:28p
 .inp:focus,.ta:focus{outline:none;border-color:#0a5fd0;box-shadow:0 0 0 3px rgba(10,95,208,.15)}
 .inp::placeholder,.ta::placeholder{color:#8795a8;font-weight:500}
 #who{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-#who>.sh,#who>#q_role{grid-column:1/3}
+#who>#q_s2_fix,#who>#q_unit_type{grid-column:1/3}
 /* 工程 */
-.lg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.lg div{background:#f3f7fb;border-radius:12px;padding:8px 10px;font-size:13px;color:#26324a;line-height:1.5}
-.lg b{display:block;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:15px;color:#141b26}
 .st{position:relative;border:2px solid #dbe7f7;border-radius:16px;padding:12px 14px 12px 30px;background:#fff;display:grid;grid-template-columns:96px 1fr;gap:7px 10px;align-items:center;margin-left:16px}
 .st .n{position:absolute;left:-18px;top:14px;width:36px;height:36px;border-radius:50%;background:#94a8bf;color:#fff;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff}
 .st .nm{grid-column:1/3;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:18px;line-height:1.4}
+.st .nm small{font-family:'Noto Sans JP',sans-serif;font-weight:500;font-size:13.5px;color:#4a5568;margin-left:10px}
 .st .rl{font-size:13.5px;font-weight:700;color:#4a5568}
 .st .chip{padding:3px 11px;font-size:14px;border-width:1.5px}
 .st .chips{gap:6px}
@@ -117,22 +165,23 @@ h2{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;font-size:28p
 .key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;font-weight:700;color:#26324a}
 .key span{display:flex;align-items:center;gap:5px}
 .key i{width:12px;height:12px;border-radius:3px}
-.cols{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;height:112px;border-bottom:2px solid #cfdbe8;padding-top:16px;position:relative}
-.cols .ph{position:absolute;inset:16px 0 0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:700;color:#8795a8;line-height:1.6}
+.cols{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;align-items:end;height:112px;border-bottom:2px solid #cfdbe8;padding-top:16px;position:relative}
+.cols .ph0{position:absolute;inset:16px 0 0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:700;color:#8795a8;line-height:1.6}
 .col{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;outline-offset:1px}
 .col b{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:12.5px;line-height:1.2;color:#26324a}
-.col i{display:block;width:100%;max-width:16px;border-radius:4px 4px 0 0;background:#a9b8ca}
-.col.in i{background:#0a5fd0}.col.out i{background:#b4571f}
+.col i{display:block;width:100%;max-width:22px;border-radius:4px 4px 0 0;background:#0a5fd0}
+.col .so{display:block;width:100%;max-width:22px;border-radius:4px 4px 0 0;background:#b4571f;margin-bottom:2px}
+.col .so+i{border-radius:0}
+.col.now b{color:#0a5fd0}
 .col:hover i,.col:focus i{filter:brightness(1.15)}
 .col .tip{display:none;position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);z-index:5;background:#141b26;color:#fff;font-size:12px;font-weight:700;line-height:1.5;padding:4px 8px;border-radius:6px;white-space:nowrap;pointer-events:none}
-.col:nth-child(-n+4) .tip{left:0;transform:none}.col:nth-last-child(-n+4) .tip{left:auto;right:0;transform:none}
+.col:nth-child(-n+3) .tip{left:0;transform:none}.col:nth-last-child(-n+3) .tip{left:auto;right:0;transform:none}
 .col:hover .tip,.col:focus .tip{display:block}
-.xs{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:-4px}
+.xs{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin-top:-4px}
 .xs span{position:relative;justify-self:center;width:21px;height:21px;border-radius:6px;border:1.5px solid #cbd6e3;background:#fff;color:#4a5568;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:13px;line-height:18px;text-align:center}
 .xs span.in{background:#0a5fd0;border-color:#0a5fd0;color:#fff}
 .xs span.out{background:#b4571f;border-color:#b4571f;color:#fff}
-.xs span.none{border-style:dashed;color:#a9b8ca}
-.xs span.redo::after{content:"";position:absolute;right:-5px;top:-5px;width:9px;height:9px;border-radius:50%;background:#c0392b;box-shadow:0 0 0 2px #fff}
+.xs span.now{box-shadow:0 0 0 2.5px #f2650c}
 .ct{margin:4px 0 0;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:14.5px}
 .nl{list-style:none;margin:2px 0 0;padding:0;columns:2;column-gap:10px;font-size:12.5px;font-weight:700;color:#26324a;line-height:1.75}
 .nl li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -170,19 +219,50 @@ noscript p{background:#fff8f6;border:2px solid #c0392b;border-radius:12px;paddin
  .bar{margin:22px -18px 0;padding:8px 18px;overflow-x:auto}
  .bar a span{display:none}.bar a{padding:3px}
  .side{position:static;max-height:none}
- .lg{grid-template-columns:1fr 1fr}
+ .ask{grid-template-columns:1fr}
+ .tb li{flex-wrap:wrap}
+ .ub{grid-template-columns:1fr;gap:2px 0}.ub dd{margin-bottom:6px}
  .st{grid-template-columns:1fr}.st .nm{grid-column:auto}
  .mx{font-size:13.5px}.mx th{font-size:11.5px}
  .q.sub{margin-left:0}
- #who{grid-template-columns:1fr}#who>.sh,#who>#q_role{grid-column:auto}
+ #who{grid-template-columns:1fr}#who>#q_s2_fix,#who>#q_unit_type{grid-column:auto}
+ .fm{grid-template-columns:1fr}.ph::after{display:none !important}.ph.all{grid-column:auto}
 }
 @media print{
  body{background:#fff}.page{max-width:none;padding:0}
- .bar,.btns,.pp,.pv,.guide{display:none}
+ .bar,.btns,.pp,.pv,.guide,.ask,.nx,.empty{display:none}
  .wrap{grid-template-columns:1fr}.side{position:static;max-height:none;box-shadow:none;break-inside:avoid}
- .q,.st{break-inside:avoid}
- .sec{break-before:auto}
+ .q,.st,.tb,.ub{break-inside:avoid}
+ .sec.sel{display:flex}
 }
+
+.client{display:inline-block;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:19px;color:#141b26;border-bottom:3px solid #f2650c;padding-bottom:2px;margin-bottom:10px}
+.st .nm .tt{font-style:normal;font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:12px;color:#a34a08;background:#fff6ec;border:1px solid #f2c9a4;border-radius:999px;padding:0 9px;margin-left:10px;white-space:nowrap;vertical-align:2px}
+.st .rl.mu{color:#b4321f}
+.st .chips.mu .chip[aria-pressed="true"]{background:#c0392b;border-color:#c0392b}
+.st .mb{grid-column:1/3;justify-self:start;cursor:pointer;border:0;background:none;padding:2px 0;font-size:14px;font-weight:700;color:#0a5fd0}
+.st .mb::before{content:"＋ "}
+.st.open .mb::before{content:"－ "}
+.st .more{grid-column:1/3;display:none;grid-template-columns:96px 1fr;gap:7px 10px;align-items:center;border-top:1.5px dashed #dbe7f7;padding-top:9px}
+.st.open .more{display:grid}
+.st .more .inp{padding:6px 12px;font-size:15px}
+.st .sb{grid-column:1/3;justify-self:start;cursor:pointer;border:1.5px solid #c3d2e4;background:#fff;border-radius:999px;padding:3px 14px;font-size:14px;font-weight:700;color:#4a5568}
+.st .sb[aria-pressed="true"]{background:#f2650c;border-color:#f2650c;color:#fff}
+.st.star{box-shadow:0 0 0 3px #fde3cf}
+.st .badge{position:absolute;right:12px;top:12px;font-size:12px;font-weight:700;color:#b4321f;background:#fff1ee;border-radius:999px;padding:0 9px}
+.memo{display:flex;flex-direction:column;gap:6px}
+.memo .mt{align-self:flex-start;cursor:pointer;border:0;background:none;padding:0;font-size:14px;font-weight:700;color:#0a5fd0}
+.memo .inp{display:none;padding:7px 12px;font-size:15px}
+.memo.open .mt{display:none}.memo.open .inp{display:block}
+.mw{border:1.5px solid #f3c7bd;background:#fff8f6;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.mw>b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:16px;color:#b4321f}
+.mw .q{background:#fff}
+.dd{border:1.5px solid #f2c9a4;background:#fff6ec;border-radius:16px;padding:14px 18px;margin:4px 0 14px}
+.dd b{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:16px;color:#a34a08}
+.dd ul{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:4px;font-size:15px;font-weight:700}
+.dd p{margin:6px 0 0;font-size:14px;color:#4a5568}
+@media (max-width:1000px){.st .more{grid-template-columns:1fr}.st .mb,.st .sb{grid-column:auto}}
+@media print{.st .more{display:grid}.memo .inp{display:block}.memo .mt{display:none}}
 </style>
 </head>
 <body>
@@ -191,25 +271,48 @@ noscript p{background:#fff8f6;border:2px solid #c0392b;border-radius:12px;paddin
 
 <section class="hero">
   <div>
+    <div class="client">東都セパレーター工業株式会社 様</div>
     <div class="kicker"><i></i>1月の初回ミーティングに向けて</div>
     <h1>業務フローの<br>ヒアリングシート</h1>
-    <p class="lead">12月2日のお打ち合わせで決まった進め方に沿って、今の業務の流れと、各工程で使っている時間を伺います。選ぶだけの設問が中心です。</p>
+    <p class="lead">12月2日のお打ち合わせで決まった進め方に沿って、貴社の分離機ができるまでの流れを、作業ごとに伺います。作業ごとに「担当」「使った時間」「もったいないと感じる所」を選んでいただくと、どこに時間とムダがあるかが見えてきます。工程ごとにシートを分けてありますので、ご担当の工程だけお答えください。</p>
   </div>
   <div class="top">
     <span class="lab">ご回答の使い道</span>
     <div class="use"><svg viewBox="0 0 48 48" fill="none" stroke="#0a5fd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="12" height="9" rx="2"/><rect x="32" y="8" width="12" height="9" rx="2"/><rect x="18" y="31" width="12" height="9" rx="2"/><path d="M16 12.5h16M38 17v7H24v7"/></svg><div><em>STEP 1</em><b>業務フローを1枚の図にします</b></div></div>
     <i class="arrow"></i>
-    <div class="use"><svg viewBox="0 0 48 48" fill="none" stroke="#0a5fd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="12"/><path d="M29 29l12 12"/><path d="M14 22l4-6 4 5 4-7" stroke="#c0392b"/></svg><div><em>STEP 2</em><b>時間がかかっている所を数字で出します</b></div></div>
+    <div class="use"><svg viewBox="0 0 48 48" fill="none" stroke="#0a5fd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="12"/><path d="M29 29l12 12"/><path d="M14 22l4-6 4 5 4-7" stroke="#c0392b"/></svg><div><em>STEP 2</em><b>時間とムダがある所を数字で出します</b></div></div>
     <i class="arrow"></i>
     <div class="use last"><svg viewBox="0 0 48 48" fill="none" stroke="#f2650c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36"/><rect x="10" y="26" width="7" height="14" fill="#fde3cf"/><rect x="21" y="18" width="7" height="22" fill="#fde3cf"/><rect x="32" y="9" width="7" height="31" fill="#f2650c"/></svg><div><em>STEP 3</em><b>初回ミーティングで、最初に取り組む所を決めます</b></div></div>
   </div>
 </section>
 
 <section class="guide" aria-label="ご記入にあたって">
-  <div class="gd"><b>分かる所だけで構いません</b><p>空欄のまま送信できます。</p></div>
-  <div class="gd"><b>「わからない」も大事な回答です</b><p>章の最後に、詳しい方のお名前だけご記入ください。</p></div>
-  <div class="gd"><b>途中で閉じても続きから</b><p>同じパソコンの同じブラウザで開くと、入力が残っています。</p></div>
-  <div class="gd"><b>ほかの方にお願いするとき</b><p>このページのアドレスをそのままお渡しください。お一人ずつ送信できます。</p></div>
+  <div class="gd"><b>ご担当の工程だけで構いません</b><p>ほかの工程は、担当の方にお回しください。</p></div>
+  <div class="gd"><b>伺った内容は、先に入れてあります</b><p>オレンジ色の印が付いた所です。違う所だけ直してください。</p></div>
+  <div class="gd"><b>選ぶだけで答えられます</b><p>書き足したい所だけ「ひとこと」をお使いください。空欄や「わからない」も大事な回答です。</p></div>
+  <div class="gd"><b>気になる作業には★を</b><p>「1月に詳しく話したい」を押した作業は、初回ミーティングで詳しく伺います。途中で閉じても、同じパソコンなら続きから入力できます。</p></div>
+</section>
+
+<section class="pick" id="pick" aria-label="ご担当の工程を選ぶ">
+  <div class="sh"><h2>ご担当の工程を選んでください</h2></div>
+  <p class="sl">製品ができるまでの流れを、9つの工程に分けています。選んだ工程のシートだけが開きます。いくつ選んでも構いません。</p>
+  <div id="maptold"></div>
+  <div class="fm" id="fm" role="group" aria-label="工程"></div>
+  <p class="msg2">工程を1つ以上選んでください。</p>
+  <div id="who"></div>
+</section>
+
+<section class="ask" aria-label="ほかの方にお願いするときの文面">
+  <div>
+    <b>ご担当でない工程は、担当の方へ</b>
+    <p>お願いしたい工程を選ぶと、その工程のシートが開くリンク入りの文面になります。「ご回答の目安」を足して、メールやチャットでお送りください。</p>
+    <button type="button" class="btn sec2" id="askc">文面をコピーする</button>
+  </div>
+  <div class="askr">
+    <span class="lb">お願いしたい工程</span>
+    <div class="chips" id="askp" role="group" aria-label="お願いしたい工程"></div>
+    <textarea class="ta" id="askt" readonly aria-label="依頼の文面"></textarea>
+  </div>
 </section>
 
 <noscript><p>このページは、ブラウザのJavaScriptを有効にしてご利用ください。</p></noscript>
@@ -217,13 +320,13 @@ noscript p{background:#fff8f6;border:2px solid #c0392b;border-radius:12px;paddin
 <nav class="bar" id="bar" aria-label="章の一覧"></nav>
 
 <div class="wrap">
-  <div class="main" id="main"></div>
+  <div class="main" id="main"><div class="empty" id="empty">上で工程を選ぶと、ここにその工程のシートが開きます。</div></div>
   <aside class="side" aria-label="ご回答からできる図">
     <h3>ご回答からできる図</h3>
-    <p class="sm">「2 業務の流れ」で担当と時間を選ぶと、図ができていきます。</p>
-    <div class="key"><span><i style="background:#0a5fd0"></i>社内</span><span><i style="background:#b4571f"></i>外部に依頼</span><span><i style="background:#fff;border:1.5px solid #cbd6e3"></i>未回答</span><span><i style="background:#c0392b;border-radius:50%;width:9px;height:9px"></i>やり直しあり</span></div>
+    <p class="sm">作業ごとの担当と時間を選ぶと、図ができていきます。ほかの方のご回答と合わせて、貴社の業務フローを1枚にまとめます。</p>
+    <div class="key"><span><i style="background:#0a5fd0"></i>社内</span><span><i style="background:#b4571f"></i>外部の方</span></div>
     <p class="ct">工程ごとに使った時間（日）</p>
-    <div class="cols" id="cols" role="img" aria-label="工程ごとに使った時間の縦棒グラフ"></div>
+    <div class="cols" id="cols" role="img" aria-label="9つの工程ごとに使った時間の縦棒グラフ"></div>
     <div class="xs" id="xs" aria-hidden="true"></div>
     <ol class="nl" id="nl"></ol>
     <div class="sts" id="sts"></div>
@@ -234,6 +337,7 @@ noscript p{background:#fff8f6;border:2px solid #c0392b;border-radius:12px;paddin
 <section class="send" id="send">
   <h2>送信</h2>
   <p>ご回答は、貴社へのご支援のために使います。送信した後も、同じパソコンで内容を直して送り直せます。</p>
+  <div class="dd" id="dd"></div>
   <input class="hp" type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="pv" id="pv">このページは見本です。送信ボタンを押しても、回答は送られません。</p>
   <div class="btns">
@@ -248,111 +352,45 @@ noscript p{background:#fff8f6;border:2px solid #c0392b;border-radius:12px;paddin
 <footer><b>ロアニクス株式会社</b><span>大阪市中央区南船場3-2-22 おおきに南船場ビル205</span></footer>
 </div>
 
+<script type="application/json" id="sheet-data">{"company":"東都セパレーター工業株式会社","who":[["me","ご自身","in"],["in","社内のほかの方","in"],["out","外部の方","out"],["none","この作業はなし","none"],["unk","わからない",""]],"time":[["h","半日以内",0.5],["d1","1〜2日",1.5],["d4","3〜5日",4],["w1","1〜2週間",7.5],["w2","2週間以上",10],["unk","わからない",null]],"muda":["聞き直し・確認の行き来","資料や過去の案件を探す","同じ内容を何度も書く","やり直し（手戻り）","分かる方の手が空くのを待つ","外部の方の返事・作業を待つ","判断・承認を待つ","移動・出張","特になし"],"tool":["決まった書式","過去の案件の資料","メール","電話","紙・手書きのメモ","Excel","担当の方の頭の中","その他"],"wait":["なし","半日以内","1〜2日","3日以上","わからない"],"gate":["毎回行う","案件による","行っていない","わからない"],"freq":["毎回","2〜3回に1回","たまに","わからない"],"cause":["決まった書式や手順がない","分かる方が限られる","記録が残っていない","外部の方に頼っている","お客様からの情報が後から来る","社内の確認に時間がかかる","その他","わからない"],"excl":["特になし","わからない","決まっていない","残っていない","決まったものはない","特にない"],"unit":["分離機の基本の機械（標準のまま）","付属の設備が付いたもの、ほかの機械と連動させたもの","特注品","改造して作ったもの・テスト機"],"phases":[{"id":"p1","no":1,"name":"営業・見積","sub":"引き合い、テスト機での確認、見積・提案","lead":"分離機のお引き合いから、見積・提案までの工程です。","tasks":[["引き合いを受ける","電話・メール・ご紹介",""],["ご要望を伺う","用途・設置する場所",""],["現地調査","設置場所の確認",""],["テスト機での確認","共同開発など","12月2日"],["外部の方への見積依頼","付属の設備・連動など",""],["見積・提案","範囲と金額",""]]},{"id":"p2","no":2,"name":"受注","sub":"受注、仕様を決める、お客様の仕様確認","lead":"仕様を決めて、お客様に確認していただき、制御盤の製作に入るまでの工程です。","tasks":[["受注・ご注文","注文書・契約",""],["仕様を決める","項目を埋めていく","12月2日"],["電気・エアの確認","電源の容量・エアの量","12月2日"],["仕様書を作る","社内または外部の方","11月4日"],["お客様に仕様確認","承認をいただく","12月2日"],["仕様の変更・追加","確認の後に変わったとき",""]]},{"id":"p3","no":3,"name":"構想設計","sub":"メカ・電気・制御の構想、日程・予算","lead":"メカ・電気・制御の方式を決め、構想DRで合流する工程です。","tasks":[["日程・予算","工程表と予算",""],["メカ構想","方式と配置",""],["電気構想","盤と安全回路",""],["制御構想","動作の順番と時間",""],["PLCのメーカーを決める","三菱・ご指定のキーエンス","11月4日"],["長納期品","機種と納期",""]],"gate":["構想DR","方式が決まった段階で、設計の内容を関係する方で確かめる場"]},{"id":"p4","no":4,"name":"詳細設計","sub":"図面、回路図、ソフト設計、外部への依頼","lead":"図面とプログラムを作り込み、詳細DRで確かめる工程です。","tasks":[["メカ詳細","図面・強度",""],["回路図","電気図面・I/O表",""],["ソフト設計","PLC・タッチパネル",""],["外部の方への依頼","付属の設備・連動など","11月4日"],["先行手配","長納期品を発注",""],["承認図","外形と配置",""],["安全の検討","危険の洗い出し",""]],"gate":["詳細DR","図面とプログラムができた段階で、設計の内容を関係する方で確かめる場"]},{"id":"p5","no":5,"name":"製作","sub":"部品手配、制御盤の製作、組立・配線","lead":"部品の加工・制御盤の製作・組立を進め、1台の分離機にまとめる工程です。","tasks":[["プログラム作成","机上での確認",""],["部品手配","発注・納期管理",""],["部品加工","板金・機械加工",""],["制御盤の製作","社内または外部の方","12月2日"],["受入検査","部品と寸法",""],["組立・配線","機械・盤・配管",""]]},{"id":"p6","no":6,"name":"社内での動作確認","sub":"仮組み、動作確認、調整","lead":"仮組みで動くかを確かめ、調整して出荷に備える工程です。","tasks":[["仮組み","動かせる形に組む","11月4日"],["動作確認","動くかの確認","11月4日"],["機構の調整","回転・振動・精度",""],["配線・ソフトの手直し","不具合が出たとき",""],["取説・資料","並行して作成",""]],"gate":["社内立会","出荷前に、お客様が動作を確かめる検査"]},{"id":"p7","no":7,"name":"出荷・現地","sub":"輸送、据付、現地での確認と手直し","lead":"据え付けた後に、お客様の工場で動かして確かめる工程です。","tasks":[["分解・輸送","梱包・手配",""],["搬入・据付","固定・芯出し",""],["電源・エアの接続","お客様側の設備",""],["現地で動かして確認","稼働を見る","11月4日"],["その場での手直し","現地で直す","11月4日"],["操作のご説明","操作と保全",""]],"gate":["現地検査","据え付けた後に、お客様の工場で動作を確かめる検査"]},{"id":"p8","no":8,"name":"納品","sub":"立上げ支援、完成図書、検収","lead":"立上げを支援し、完成図書をそろえて検収を迎える工程です。","tasks":[["立上げ支援","条件出し・調整",""],["完成図書","図面・取説・ソフト",""],["検収の手続き","書類・ご確認",""]],"gate":["検収","引き渡しの確定"]},{"id":"p9","no":9,"name":"アフター","sub":"不具合対応、1年目のメンテナンス、改造","lead":"納めた分離機の不具合対応やメンテナンスを通じて、次の案件につなげる工程です。","tasks":[["不具合の連絡を受ける","電話・メールなど",""],["原因の切り分け","ソフト・回路・現物","12月2日"],["外部の方を呼ぶ","日程調整・立会い","11月4日"],["現地での対応","駆けつけ",""],["1年目のメンテナンス","点検と、お客様へのご説明","12月2日"],["保守部品","手配・生産中止品",""],["改造・増設","次の案件",""]]},{"id":"pa","no":0,"name":"全体","label":"全体（責任者の方）","sub":"教える体制、1月の訪問など、工程をまたぐ内容","lead":"工程をまたぐ内容です。全体を見ている方にお願いします。","tasks":[]}],"pre":{"company":"東都セパレーター工業株式会社","spec_doc_who":"外部の方（要望をお伝えして、作っていただく）","spec__power":"分かる方が限られる","spec__air":"分かる方が限られる","spec_people":"1名","out_eq":["付属の設備が付くもの","ほかの機械と連動させるもの","キーエンスが入る大きい設備"],"out_what":["仕様書の作成","ソフトの作成（PLC）","納品後の不具合の対応"],"tr_what":"新しいプログラムを入れた後、エラーが出るようになった件","plc_people":"1名"},"tag":{"p2":"12月2日に、最初に取り組むテーマに決まった工程です"},"maptold":{"t":"toldbox","items":[["12月2日","流れは「仕様を決める → お客様に仕様を確認 → 制御盤を作る」"],["11月4日","分離機の基本の機械で簡単なものは社内で対応。付属の設備が付くもの、ほかの機械と連動させるもの、キーエンスが入る大きい設備は、外部にお願いすることがある"]],"note":"この内容を、製品ができるまでの一般的な流れに当てはめています。工程の中の作業は、貴社で伺った作業に印を付けています。"},"entry":[{"k":"s2_fix","t":"area","q":"この流れで、貴社の実際と違う所があれば教えてください","ph":"例：構想設計と詳細設計は分けていない／仕様確認の前に、社長に一度見せている"},{"k":"company","t":"text","q":"会社名","ac":"organization"},{"k":"name","t":"text","q":"お名前","req":1,"ac":"name"},{"k":"unit_type","t":"single","q":"思い浮かべる1台は、どれに近いですか","n":"各工程の作業は、直近で関わった1台を思い浮かべてお答えください。","o":"UNIT"}],"x":{"p1":{"qs":[{"t":"head","q":"見積について"},{"k":"q_who","t":"single","q":"見積を作るのは、どなたですか","o":["社長","営業の方","技術の方","案件による","わからない"]},{"k":"q_base","t":"multi","q":"見積は、何をもとに作っていますか","o":["過去の似た案件","決まった単価表","外部の方の見積","その都度積み上げる","その他","わからない"]},{"k":"q_again","t":"single","q":"見積を出した後に仕様が変わり、出し直すことはありますか","o":["よくある","ときどき","ほとんどない","わからない"]},{"k":"q_test","t":"single","q":"テスト機を使った確認は、年に何件ほどありますか","told":"12月2日に、改造して作ったテスト機をお客様の所で確かめる共同開発があると伺いました","o":["0件","1〜2件","3〜5件","6件以上","わからない"]}]},"p2":{"pre":[{"t":"toldbox","k":"s3_fix","fix":1,"items":[["12月2日","仕様書の作り方と、電気・エアなどの確認する項目（必要な電源の容量、エアの要否と量など）が、整理されていない"],["12月2日","自社の機械が電気やエアをどのくらい使うかが分かる方は、お一人"],["11月4日","外部にお願いする設備は、要望をお伝えして、仕様書類も作っていただいている"]]},{"t":"usebox","rows":[["ご回答の使い道","ご回答と打ち合わせの記録をもとに、貴社の分離機に合わせた仕様書の書式を作ります。"],["最初にお渡しするもの","仕様書のひな形。項目に沿って埋めれば、仕様が決まる書式です。続けて、打ち合わせで最低限確認する項目のひな形を作ります。",1],["ロアニクスの進め方","パナソニックで17年、カスタム設備の仕様決めから納品後の対応までを一貫して担当してきた経験をもとに作ります。"]]}],"qs":[{"t":"head","q":"仕様決めについて"},{"k":"spec_tool","t":"multi","q":"仕様を決めるとき、いま何を使っていますか","o":["決まった書式","過去の案件の資料","手書きのメモ","メールのやり取り","担当の方の頭の中","その他"]},{"k":"spec_doc_who","t":"single","q":"外部にお願いする設備の仕様書は、どなたが作っていますか","told":"11月4日に伺った内容を入れています","o":["社内で作る","外部の方（要望をお伝えして、作っていただく）","案件による","わからない"]},{"k":"spec","t":"matrix","q":"お客様に確認する項目は、いまどうなっていますか","n":"項目ごとに、いちばん近いものを1つ選んでください。","cols":["毎回確認\nしている","案件に\nよる","確認して\nいない","分かる方が\n限られる"],"rows":[["power","電源（電圧・容量）","12月2日に伺った内容"],["air","エア（要否・圧力・量）","12月2日に伺った内容"],["option","付属の設備の有無と内容"],["link","ほかの機械との連動"],["maker","PLCのメーカーのご指定"]]},{"k":"spec_other","t":"area","q":"ほかに、毎回確認している項目や、聞き漏れやすい項目があれば教えてください"},{"k":"spec_list","t":"single","q":"自社の機械が使う電気とエアの量をまとめた一覧は、ありますか","o":["ある（データ）","ある（紙）","機種による","ない","わからない"]},{"k":"spec_people","t":"single","q":"機械が使う電気やエアの量まで分かる方は、何名ですか","told":"12月2日に伺った内容を入れています","o":["1名","2名","3名以上","わからない"]},{"k":"spec_round","t":"single","q":"お客様の仕様確認が終わるまでに、やり取りは何往復ほどありますか","o":["1回で決まる","2〜3往復","4往復以上","わからない"]},{"k":"spec_reask","t":"single","q":"仕様確認の後に、担当の方がお客様へ聞き直しに行くことはありますか","o":["よくある","ときどき","ほとんどない","わからない"]},{"k":"spec_rec","t":"multi","q":"仕様の打ち合わせの記録は、何で残っていますか","n":"最低限確認する項目のひな形は、この記録をもとに作ります。","o":["議事録","録音・録画","メール","手書きのメモ","担当の方の記憶のみ","わからない"]},{"k":"spec_redo","t":"single","q":"直近1年で、聞き漏れや決め忘れが原因の手戻りは何回ありましたか","o":["0回","1〜2回","3〜5回","6回以上","わからない"]},{"t":"head","q":"そのうち1件を教えてください"},{"k":"case_what","t":"text","sub":1,"q":"何を聞いていなかった、または決めていなかったか","ph":"例：設置先の電源の容量"},{"k":"case_when","t":"single","sub":1,"q":"どの段階で分かりましたか","o":["設計の途中","製作の途中","社内での動作確認","現地","納品後"]},{"k":"case_cost","t":"single","sub":1,"q":"直すのに使った時間","o":["半日以内","1〜2日","3〜5日","1週間以上","わからない"]}]},"p3":{"qs":[{"t":"head","q":"標準にする設備"},{"t":"toldbox","items":[["11月4日","今あるソフトを分析して、標準になるソフト（部品の組み合わせで作れる形）を作り、それを土台に社内でできる範囲を広げていく"],["11月4日","土台にする設備と、分析するソフトは、これから決める"]]},{"t":"usebox","rows":[["ご回答の使い道","土台にする設備とソフトが決まりしだい、今あるソフトの分析に入ります。"]]},{"k":"base_eq","t":"text","q":"標準づくりの土台にするなら、どの分離機がよいとお考えですか","ph":"機種の名前や型式で構いません"},{"k":"base","t":"matrix","q":"その分離機について、次のものはいまどの形でありますか","cols":["データで\nある","紙だけ","外部の方が\nお持ち","ない","わから\nない"],"rows":[["plc","ソフト（編集できるデータ）"],["spec","仕様書"],["circuit","回路図（電気図面）"],["trouble","トラブル対応の記録"]]},{"t":"head","q":"見直したい設備"},{"k":"kaizen","t":"area","q":"見直したい設備と、気になっている所を教えてください","told":"11月4日に、何十年も前に作った設備の見直し（シリンダーの本数、リミットスイッチの要否など）を、その都度相談したいと伺いました","ph":"設備の名前と、気になっている所を1件ずつご記入ください"}]},"p4":{"qs":[{"k":"unit_plc","t":"single","q":"その1台のPLCのメーカー","told":"11月4日に「基本は三菱、お客様のご指定でキーエンス」と伺いました","o":["三菱","キーエンス","その他","わからない"]},{"t":"head","q":"回路図（電気図面）について"},{"k":"cir_back","t":"single","sub":1,"q":"回路図が、確認の段階で差し戻されることはありますか","o":["よくある","ときどき","ほとんどない","わからない"]},{"k":"cir_fix","t":"single","sub":1,"q":"差し戻されたとき、直すのはどなたですか","o":["描いた方ご自身","社内のほかの方","外部の方","案件による","わからない"]},{"t":"head","q":"外部にお願いしている作業"},{"t":"usebox","rows":[["ご回答の使い道","12月2日に、外部に任せている部分を社内で対応できるようにしたいと伺いました。どこからどこまでをお願いしているかを区分けし、社内に移す順番を決めます。"]]},{"k":"out_eq","t":"multi","q":"外部にお願いしている設備","told":"11月4日に伺った内容を入れています","o":["付属の設備が付くもの","ほかの機械と連動させるもの","キーエンスが入る大きい設備","基本の機械（標準のもの）","その他"]},{"k":"out_what","t":"multi","q":"その設備で、外部にお願いしている作業","told":"11月4日に伺った内容を入れています。ほかにあれば足してください","o":["仕様書の作成","電気の設計（回路図）","制御盤の製作","ソフトの作成（PLC）","タッチパネルの画面","現地での調整","納品後の不具合の対応","その他"]},{"k":"out_give","t":"multi","q":"お願いするとき、何をお渡ししていますか","o":["口頭・電話での説明","メール","仕様書","図面","過去の案件の資料","決まっていない"]},{"k":"out_back","t":"multi","q":"納品のとき、何が戻ってきますか","n":"ソフトや回路図がデータで手元にあるかどうかで、社内でできる範囲が変わります。","o":["ソフトのデータ（編集できる形）","回路図","仕様書","操作や動作の説明書","完成品だけ","わからない"]},{"k":"out_n","t":"single","q":"外部へのお願いは、年に何件ほどですか","o":["1〜2件","3〜5件","6〜10件","11件以上","わからない"]},{"k":"out_wait","t":"single","q":"お願いしてから納めていただくまで、どのくらいかかりますか","o":["2週間以内","1か月ほど","2〜3か月","それ以上","わからない"]},{"k":"out_want","t":"multi","q":"まず社内でできるようにしたい作業","o":["仕様書の作成","電気の設計（回路図）","制御盤の製作","ソフトの作成（PLC）","タッチパネルの画面","現地での調整","納品後の不具合の対応","その他"]}]},"p5":{"qs":[{"t":"head","q":"制御盤の製作について"},{"k":"ban_who","t":"single","q":"制御盤の製作は、どなたが行っていますか","o":["社内","外部の方","案件による","わからない"]},{"k":"ban_wait","t":"single","q":"制御盤の部品がそろうのを待って、作業が止まることはありますか","o":["よくある","ときどき","ほとんどない","わからない"]}]},"p6":{"pre":[{"t":"toldbox","items":[["11月4日","出荷前の検査は、仮組みで動くかを確認している"]]}],"qs":[{"t":"head","q":"動作確認について"},{"k":"dbg_list","t":"multi","q":"動作確認で確かめる項目は、何で決まっていますか","o":["決まったチェック表","過去の案件の資料","担当の方の経験","その都度決める","わからない"]},{"k":"dbg_fix","t":"single","q":"動作確認で不具合が出たとき、直すのはどなたですか","o":["ご自身","社内のほかの方","外部の方","案件による","わからない"]},{"k":"dbg_log","t":"single","q":"動作確認で出た不具合は、記録に残していますか","o":["残している","担当の方の記憶のみ","残していない","わからない"]}]},"p7":{"pre":[{"t":"toldbox","items":[["11月4日","現場で付けないと分からない所は、据え付けた後に動かして、その場で直している"]]}],"qs":[{"t":"head","q":"据え付けた後の手直しについて"},{"k":"adj_what","t":"multi","q":"据え付けた後に、現地で直すことが多いのはどれですか","o":["機械の調整","配線の手直し","ソフトの手直し","お客様側の設備との取り合い","その他"]},{"k":"adj_days","t":"single","q":"現地での手直しで、予定より滞在が延びることはありますか","o":["よくある","ときどき","ほとんどない","わからない"]},{"k":"adj_log","t":"single","q":"現地で直した内容は、記録に残していますか","o":["残している","担当の方の記憶のみ","残していない","わからない"]}]},"p8":{"qs":[{"t":"head","q":"完成図書について"},{"k":"doc_in","t":"multi","q":"完成図書に入れているもの","n":"後から不具合を調べるときに、手元に何が残っているかを伺います。","o":["回路図","ソフトのデータ","取扱説明書","部品表","決まっていない","わからない"]}]},"p9":{"pre":[{"t":"usebox","rows":[["ご回答の使い道","12月2日に、エラーが出たときの前後の状況を、手間をかけずに記録に残す仕組みを優先すると決まりました。連絡の届き方と記録の残り方に合わせて、残せる形を選びます。使う道具と仕組みは、こちらで調べたうえで1月にご提案します。"],["最初に取り組むこと","納品後の不具合の一次対応。原因の切り分けまでを、社内でできるようにします。",1],["あわせて進めること","お客様へのメンテナンスのご案内を、絵で伝わる資料にする形を検討します。出向く回数とお問い合わせを減らすことがねらいです。"]]}],"qs":[{"t":"head","q":"トラブルの連絡と記録"},{"k":"tr_what","t":"text","q":"どのトラブルについてお答えいただきますか","told":"12月2日に伺った件を入れています。別の件でお答えいただく場合は、書き換えてください"},{"k":"tr_via","t":"single","q":"最初の連絡は、何で届きましたか","o":["電話","メール","LINEなどのチャット","訪問したときに聞いた","その他"]},{"k":"tr_recv","t":"single","q":"連絡を受けたのは、どなたですか","o":["営業の方","技術の方","社長","その他"]},{"k":"tr_sym","t":"multi","q":"症状は、何で伝わりましたか","o":["言葉の説明だけ","写真","動画","エラー番号や画面の表示","設備から取り出したデータ"]},{"k":"tr_look","t":"multi","q":"原因を調べるとき、何を見ましたか","o":["ソフト（ラダー）","回路図","取扱説明書","過去のメール","社内の分かる方に聞いた","外部の方に聞いた","現地で実機を見た"]},{"k":"tr_days","t":"single","q":"解決までの期間","o":["当日","2〜3日","1週間ほど","2週間以上","まだ解決していない"]},{"k":"tr_log","t":"multi","q":"対応した内容は、いまどこに残っていますか","o":["残っていない","担当の方の頭の中","メール","紙のメモ","Excelなどの一覧","日報・報告書"]},{"k":"tr_n","t":"single","q":"トラブルの連絡は、月に何件ほどですか","o":["0〜1件","2〜3件","4〜5件","6件以上","わからない"]},{"k":"tr_hours","t":"single","q":"1件の対応に使う時間（調べる・直す・移動を含む）","o":["1時間以内","半日","1日","2〜3日","それ以上","わからない"]},{"t":"head","q":"外部の方に来ていただく対応"},{"k":"out_call","t":"single","q":"直近1年で、納品後の不具合のために外部の方に来ていただいた回数","told":"11月4日に、特注品の不具合はその都度来ていただいていると伺いました","o":["0回","1〜2回","3〜5回","6回以上","わからない"]},{"k":"out_come","t":"single","q":"来ていただくまでに、どのくらい待ちますか","o":["当日〜翌日","2〜3日","1週間ほど","それ以上","わからない"]},{"t":"head","q":"お客様へのメンテナンスのご案内"},{"k":"mt_n","t":"single","q":"お客様にメンテナンスの方法をお伝えしに伺うのは、年に何回ほどですか","told":"12月2日に、納めて1年の設備でお伝えしていると伺いました","o":["1〜2回","3〜5回","6〜10回","11回以上","わからない"]},{"k":"mt_tool","t":"multi","q":"そのとき、何を使ってお伝えしていますか","o":["取扱説明書","その場での説明と実演","専用の資料","写真・動画","決まったものはない"]},{"k":"mt_days","t":"single","q":"1回に使う日数（移動を含む）","o":["1日","2日","3日以上","わからない"]},{"k":"mt_again","t":"single","q":"お伝えした後に、同じ内容のお問い合わせをいただくことはありますか","o":["よくある","ときどき","ほとんどない","わからない"]}]},"pa":{"qs":[{"k":"unit_lead","t":"single","q":"直近の1台で、受注から納品までにかかった期間","o":["1か月以内","1〜2か月","2〜3か月","3〜6か月","6か月以上","わからない"]},{"k":"trip","t":"single","q":"技術の方の出張（据付・メンテナンス・不具合対応）は、月に何日ほどですか","told":"12月2日に、12月は京都と大分への出張があると伺いました","o":["0〜2日","3〜5日","6〜10日","11日以上","わからない"]},{"t":"head","q":"教える体制"},{"t":"toldbox","k":"s6_fix","fix":1,"items":[["11月4日","今年の前半までは、ソフトづくりの経験が豊富な方に相談しながら作っていた"],["11月4日","その方に対応していただく形が中心で、社内の方へ引き継ぐ形にはなっていなかった"],["11月4日","社内では、先輩が教える形ではなく、各自が案件に合わせて勉強しながら身につけてきた"],["11月4日","大手の基準ややり方を、外から取り入れたい"]]},{"t":"usebox","rows":[["ご回答の使い道","いまの学び方を踏まえて、実務の中で担当の方が育つ進め方を組みます。"],["最初に取り組むこと","貴社で実際に出荷したソフトを題材に、意味を一つずつ確かめながら読み解きます。",1],["ロアニクスの進め方","教育工学にもとづいて進めます。書式やソフトを作って終わりにせず、人が育つ仕組みとして社内に残します。"]]},{"k":"learn_how","t":"multi","q":"新しく担当になった方は、いま何で学んでいますか","o":["社内の方に聞く","過去のソフトや図面を見る","メーカーの資料・講習","外部の方に聞く","社外の研修・講習","決まったものはない"]},{"k":"learn_left","t":"multi","q":"以前ご相談されていた方に教わった内容は、何かの形で残っていますか","o":["資料","メモ","メール","ソフトや図面の中","残っていない","わからない"]},{"k":"learn_now","t":"text","q":"いま受けている、または申し込んでいる研修・講習があれば教えてください"},{"k":"learn_std","t":"area","q":"取り入れたい基準ややり方で、具体的に思い浮かぶものがあれば教えてください"},{"k":"plc_people","t":"single","q":"PLCのソフトを触れる方は、社内に何名いますか","told":"これまでに伺った内容を入れています","o":["0名","1名","2〜3名","4名以上","わからない"]},{"t":"head","q":"1月の訪問に向けて"},{"t":"usebox","rows":[["ロアニクスの進め方","オンラインだけで決めず、現物と現場を見ながら、取り組む内容を一緒に決めます。"]]},{"k":"visit","t":"multi","q":"訪問のときに、見せていただけるもの","o":["直近の案件の仕様書","外部にお願いしたときのメールや資料","制御盤とソフト","仮組みでの動作確認の様子","トラブル対応の記録","見直したい設備の実物"]},{"k":"free","t":"area","q":"そのほか、お伝えいただけることがあればご記入ください"}]}},"auto":{"task_help":"直近で関わった1台について、作業ごとに選んでください。「くわしく」は書ける所だけで構いません。","extra":{"q":"上の作業のほかに、この工程でしている作業や、細かい手順があれば教えてください","ph":"例：仕様確認の前に、社長に一度見せている／外部の方に図面を送る前に、電話で説明している"},"worst":"この工程で、いちばん時間がもったいないと感じる作業はどれですか","freq":"それは、どのくらいの頻度で起きますか","cause":"原因に近いものはどれですか","expert":"この工程について、もっと詳しい方がいればお名前を教えてください"}}</script>
 <script>
 (function(){
 'use strict';
-var STORE='lorenics-hearing-valwc5beb8';
+var STORE='lorenics-hearing-valwc5beb8-v4';
 var ENDPOINT='https://api.web3forms.com/submit';
 var ACCESS='35a54cac-ba46-4df4-822a-b2da46f7cc64';
 var LIVE=/(^|\.)lorenics\.com$/.test(location.hostname);
+var PAGE=LIVE?location.origin+location.pathname:'https://lorenics.com/hearing/valwc5beb8/';
 
-var STEPS=[
- ['引き合い・お客様との打ち合わせ','引き合い・打ち合わせ'],
- ['仕様決め','仕様決め'],
- ['お客様への仕様確認','仕様確認'],
- ['機械の設計','機械の設計'],
- ['電気の設計（回路図）','電気の設計'],
- ['制御盤の製作','制御盤の製作'],
- ['ソフトの作成（PLC・タッチパネル）','ソフトの作成'],
- ['組立・配線','組立・配線'],
- ['社内での動作確認（仮組み）','社内での動作確認'],
- ['出荷・据付','出荷・据付'],
- ['現地での調整','現地での調整'],
- ['納品後の対応（メンテナンス・トラブル）','納品後の対応']
-];
-var WHO=[['me','ご自身','in'],['in','社内のほかの方','in'],['out','外部に依頼','out'],['none','この工程はなし','none'],['unk','わからない','']];
-var TIME=[['h','半日以内',0.5,'0.5'],['d1','1〜2日',1.5,'1.5'],['d4','3〜5日',4,'4'],['w1','1〜2週間',7.5,'7.5'],['w2','2週間以上',10,'10+'],['unk','わからない',null,'']];
-var TAGS=[['find','探す','過去の資料や図面を探した'],['copy','書き写す','同じ内容を別の書式に打ち直した'],['redo','やり直し','作り直しや手戻りがあった'],['ask','聞く・教える','分かる方に聞いた、または教えた'],['wait','待つ','返事や部品を待って止まった']];
-var OUT=['電気の設計（回路図）','制御盤の製作','PLCのソフト','タッチパネルの画面','機械の設計','現地での調整','その他'];
-
-var S=[
-{id:'who',title:'ご記入者',qs:[
- {k:'company',t:'text',q:'会社名',ac:'organization'},
- {k:'name',t:'text',q:'お名前',req:1,ac:'name'},
- {k:'role',t:'multi',q:'ご担当の業務',n:'当てはまるものをすべて選んでください。',o:['営業・お客様との打ち合わせ','仕様決め','機械の設計','電気の設計','ソフト','組立・配線','出荷・納品','メンテナンス','その他']}
-]},
-{id:'s1',no:1,title:'直近の1台',nav:'直近の1台',lead:'普段のやり方ではなく、直近で出荷・納品した1台を思い浮かべてお答えください。実際の1台をたどると、流れと時間が正確に出ます。',qs:[
- {k:'unit_type',t:'single',q:'その1台は、どれに近いですか',o:['標準機（仕様は標準のまま）','標準機に付帯設備や連動を足したもの','特注機','改造機・テスト機']},
- {k:'unit_lead',t:'single',q:'受注から納品までの期間',o:['1か月以内','1〜2か月','2〜3か月','3〜6か月','6か月以上','わからない']},
- {k:'unit_plc',t:'single',q:'その1台のPLCのメーカー',told:'11月に「基本は三菱、お客様のご指定でキーエンス」と伺いました',o:['三菱','キーエンス','その他','わからない']}
-]},
-{id:'s2',no:2,title:'業務の流れ',nav:'業務の流れ',lead:'その1台について、工程ごとに「担当」「使った時間」「当てはまること」を選んでください。時間は、その工程で作業した時間の合計です。おおよそで構いません。',expert:1,qs:[
- {t:'flow'},
- {k:'between',t:'area',q:'12の工程に入っていない作業で、どなたかが拾っているものはありますか',ph:'例：外部の方との日程の調整、お客様からの追加のご要望の取りまとめ'},
- {k:'firstcall',t:'text',q:'問題が起きたとき、まず呼ばれる方はどなたですか',n:'お名前だけで構いません。'}
-]},
-{id:'s3',no:3,title:'仕様決め',nav:'仕様決め',who:'仕様決めが分かる方に',lead:'12月2日のお打ち合わせで、最初に取り組むテーマとして伺った所です。',expert:1,qs:[
- {k:'spec_tool',t:'multi',q:'仕様を決めるとき、いま何を使っていますか',o:['決まった書式','過去の案件の資料','手書きのメモ','メールのやり取り','担当の方の頭の中','その他']},
- {k:'spec',t:'matrix',q:'お客様に確認する項目は、いまどうなっていますか',n:'項目ごとに、いちばん近いものを1つ選んでください。',cols:['毎回確認\nしている','案件に\nよる','確認して\nいない','分かる方が\n限られる'],rows:[
-  ['power','電源（電圧・容量）','12月2日に伺いました'],['air','エア（要否・圧力・量）','12月2日に伺いました'],['space','設置場所の広さ・搬入の経路'],['liquid','処理する液の種類・流量'],['sludge','スラッジ（削りかす）の種類・量'],['link','相手の機械との連動（信号のやり取り）'],['maker','PLC・タッチパネルのメーカーのご指定'],['safety','安全に関わる仕様（非常停止・カバーなど）'],['user','操作する方・メンテナンスする方'],['insp','立会い検査の有無・納期']]},
- {k:'spec_people',t:'single',q:'仕様を決められる方は、何名ですか',o:['1名','2名','3名以上','わからない']},
- {k:'spec_redo',t:'single',q:'直近1年で、聞き漏れや決め忘れが原因の手戻りは何回ありましたか',o:['0回','1〜2回','3〜5回','6回以上','わからない']},
- {t:'head',q:'そのうち1件を教えてください'},
- {k:'case_what',t:'text',sub:1,q:'何を聞いていなかった、または決めていなかったか',ph:'例：設置先の電源の容量'},
- {k:'case_when',t:'single',sub:1,q:'どの段階で分かりましたか',o:['設計の途中','製作の途中','社内での動作確認','現地','納品後']},
- {k:'case_cost',t:'single',sub:1,q:'直すのに使った時間',o:['半日以内','1〜2日','3〜5日','1週間以上','わからない']},
- {k:'spec_change',t:'single',q:'仕様が決まった後に、内容が変わることはありますか',o:['ほぼ毎回','半分くらい','たまに','ほとんどない']}
-]},
-{id:'s4',no:4,title:'外部に依頼している作業',nav:'外部への依頼',lead:'外部に依頼している作業を社内でできるようにしていくために、今の依頼の形を伺います。',expert:1,qs:[
- {k:'out_what',t:'multi',q:'いま外部に依頼しているもの',o:OUT},
- {k:'out_give',t:'multi',q:'依頼するとき、何をお渡ししていますか',o:['口頭・電話での説明','メール','仕様書','図面','過去の案件の資料','決まっていない']},
- {k:'out_back',t:'multi',q:'納品のとき、何が戻ってきますか',n:'ソフトや回路図がデータで手元にあるかどうかで、社内でできる範囲が変わります。',o:['ソフトのデータ（編集できる形）','回路図','操作や動作の説明書','完成品だけ','わからない']},
- {k:'out_n',t:'single',q:'外部への依頼は、年に何件ほどですか',o:['1〜2件','3〜5件','6〜10件','11件以上','わからない']},
- {k:'out_yen',t:'single',q:'外部への依頼にかかる費用は、年間でどのくらいですか',o:['100万円未満','100〜300万円','300〜500万円','500〜1,000万円','1,000万円以上','わからない・お答えしにくい']},
- {k:'out_call',t:'single',q:'直近1年で、納品後の不具合のために外部の方に来ていただいた回数',o:['0回','1〜2回','3〜5回','6回以上','わからない']},
- {k:'out_wait',t:'single',q:'来ていただくまでに、どのくらい待ちますか',o:['当日〜翌日','2〜3日','1週間ほど','それ以上','わからない']},
- {k:'out_want',t:'multi',q:'まず社内でできるようにしたい作業',o:OUT}
-]},
-{id:'s5',no:5,title:'トラブルの連絡と記録',nav:'トラブル',lead:'直近で起きたトラブルを1件思い浮かべてお答えください。連絡の届き方と記録の残り方が分かると、手間をかけずに記録を残す仕組みを決められます。',expert:1,qs:[
- {k:'tr_what',t:'text',q:'どんなトラブルでしたか',ph:'例：ソフトを入れ替えた後から、エラーで止まるようになった'},
- {k:'tr_via',t:'single',q:'最初の連絡は、何で届きましたか',o:['電話','メール','LINEなどのチャット','訪問したときに聞いた','その他']},
- {k:'tr_recv',t:'single',q:'連絡を受けたのは、どなたですか',o:['営業の方','技術の方','社長','その他']},
- {k:'tr_sym',t:'multi',q:'症状は、何で伝わりましたか',o:['言葉の説明だけ','写真','動画','エラー番号や画面の表示','設備から取り出したデータ']},
- {k:'tr_look',t:'multi',q:'原因を調べるとき、何を見ましたか',o:['ソフト（ラダー）','回路図','取扱説明書','過去のメール','社内の分かる方に聞いた','外部の方に聞いた','現地で実機を見た']},
- {k:'tr_days',t:'single',q:'解決までの期間',o:['当日','2〜3日','1週間ほど','2週間以上','まだ解決していない']},
- {k:'tr_log',t:'multi',q:'対応した内容は、いまどこに残っていますか',o:['残っていない','担当の方の頭の中','メール','紙のメモ','Excelなどの一覧','日報・報告書']},
- {k:'tr_n',t:'single',q:'トラブルの連絡は、月に何件ほどですか',o:['0〜1件','2〜3件','4〜5件','6件以上','わからない']},
- {k:'tr_hours',t:'single',q:'1件の対応に使う時間（調べる・直す・移動を含む）',o:['1時間以内','半日','1日','2〜3日','それ以上','わからない']}
-]},
-{id:'s6',no:6,title:'資料とデータ',nav:'資料',lead:'資料がデータで残っているかどうかで、標準化やAIの活用に使える材料が決まります。',expert:1,qs:[
- {k:'doc',t:'matrix',q:'次の資料は、いまどの形で残っていますか',cols:['データで\nある','紙だけ','案件に\nよる','ない','わから\nない'],rows:[['spec','過去の仕様書'],['circuit','回路図'],['plc','PLCのソフト（編集できるデータ）'],['manual','取扱説明書'],['trouble','トラブル対応の記録'],['quote','見積書・部品表'],['cad','機械の図面・3Dデータ']]},
- {k:'doc_place',t:'multi',q:'保存している場所',o:['社内のサーバー','各自のパソコン','クラウド（Googleドライブなど）','紙のファイル','外部の会社']},
- {k:'plc_people',t:'single',q:'PLCのソフトを開いて確認できる方は、社内に何名いますか',o:['0名','1名','2〜3名','4名以上','わからない']},
- {k:'ai_use',t:'single',q:'AIの利用について、いちばん近いもの',o:['会社で契約しているものがある','個人で使っている方がいる','使っていない','わからない']}
-]},
-{id:'s7',no:7,title:'数字',nav:'数字',lead:'費用対効果を出すための数字です。おおよそで構いません。',qs:[
- {k:'n_eng',t:'single',q:'設計・制御に関わる方の人数',o:['1〜2名','3〜5名','6〜10名','11名以上']},
- {k:'n_std',t:'single',q:'年間の出荷台数（標準機）',o:['10台以下','11〜30台','31〜50台','51〜100台','101台以上','わからない']},
- {k:'n_custom',t:'single',q:'年間の出荷台数（特注機・付帯設備のあるもの）',o:['5台以下','6〜10台','11〜20台','21台以上','わからない']},
- {k:'rate',t:'single',q:'社内で使っている1時間あたりの人件費',n:'決まっていない場合は、1時間4,000円を仮の値として計算します。',o:['3,000円未満','3,000〜4,000円','4,000〜5,000円','5,000円以上','決めていない・わからない']}
-]},
-{id:'s8',no:8,title:'1月の訪問に向けて',nav:'訪問',lead:'現地で実物を拝見すると、書面では出てこない所が分かります。見せていただけるものを教えてください。',qs:[
- {k:'visit',t:'multi',q:'見せていただけるもの',o:['直近の案件の仕様書','外部に依頼したときのメールや資料','制御盤とソフト','社内での動作確認の様子','トラブル対応の記録','仕様決めの打ち合わせへの同席']},
- {k:'free',t:'area',q:'そのほか、お伝えいただけることがあればご記入ください'}
-]}
-];
-
+/* ===== 設問データ（このページの上にある sheet-data から読み込む） ===== */
+var DATA=JSON.parse(document.getElementById('sheet-data').textContent);
+var PH=DATA.phases,WHO=DATA.who,TIME=DATA.time,GATE=DATA.gate,UNIT=DATA.unit,MUDA=DATA.muda,TOOL=DATA.tool,WAIT=DATA.wait,FREQ=DATA.freq,CAUSE=DATA.cause,EXCL=DATA.excl,AUTO=DATA.auto;
+var PRE=DATA.pre,TAG=DATA.tag,MAPTOLD=DATA.maptold,X=DATA.x;
+var ENTRY=DATA.entry.map(function(q){if(q.o==='UNIT')q.o=UNIT;return q;});
 /* ---- 保存 ---- */
 var A={};
 try{A=JSON.parse(localStorage.getItem(STORE)||'{}')||{};}catch(e){A={};}
+if(!A.__t||typeof A.__t!=='object')A.__t={};
+if(!Array.isArray(A.sel))A.sel=[];
+function hasPre(k){return Object.prototype.hasOwnProperty.call(PRE,k);}
+Object.keys(PRE).forEach(function(k){if(!A.__t[k]&&A[k]===undefined)A[k]=Array.isArray(PRE[k])?PRE[k].slice():PRE[k];});
+delete PRE.company;
+function norm(v){return Array.isArray(v)?v.slice().sort().join('\u0001'):(v==null?'':String(v));}
+function changed(k){return hasPre(k)&&norm(A[k])!==norm(PRE[k]);}
+function mine(k){return !hasPre(k)||changed(k);}
+function marks(){Object.keys(PRE).forEach(function(k){var e=document.querySelector('[data-told="'+k+'"]');if(e){if(changed(k))e.classList.add('chg');else e.classList.remove('chg');}});}
 var saveT=null;
-function save(){
+function save(k){
+ if(k&&hasPre(k))A.__t[k]=1;
  clearTimeout(saveT);
  saveT=setTimeout(function(){try{localStorage.setItem(STORE,JSON.stringify(A));}catch(e){}},200);
- progress();
+ marks();progress();
 }
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
 function isUnk(l){return l.indexOf('わからない')>=0;}
+function byId(id){for(var i=0;i<PH.length;i++)if(PH[i].id===id)return PH[i];return null;}
+function isSel(id){return A.sel.indexOf(id)>=0;}
+function order(){return PH.filter(function(p){return isSel(p.id);});}
 
 /* ---- 部品 ---- */
 function chipGroup(key,opts,multi,small,onchange){
@@ -364,10 +402,10 @@ function chipGroup(key,opts,multi,small,onchange){
   function on(){return multi?(A[key]||[]).indexOf(val)>=0:A[key]===val;}
   b.setAttribute('aria-pressed',on()?'true':'false');
   b.addEventListener('click',function(){
-   if(multi){var a=(A[key]||[]).slice(),i=a.indexOf(val);if(i>=0)a.splice(i,1);else a.push(val);if(a.length)A[key]=a;else delete A[key];}
+   if(multi){var a=(A[key]||[]).slice(),i=a.indexOf(val);if(i>=0)a.splice(i,1);else{if(EXCL.indexOf(lab)>=0)a=[];else a=a.filter(function(x){return EXCL.indexOf(x)<0;});a.push(val);}if(a.length)A[key]=a;else delete A[key];}
    else{if(A[key]===val)delete A[key];else A[key]=val;}
    Array.prototype.forEach.call(box.children,function(c){c.setAttribute('aria-pressed',c._on()?'true':'false');});
-   save();if(onchange)onchange();
+   save(key);if(onchange)onchange();
   });
   b._on=on;box.appendChild(b);
  });
@@ -378,18 +416,26 @@ function textInput(q,area){
  if(!area)i.type='text';
  i.id='f_'+q.k;if(q.ph)i.placeholder=q.ph;if(q.ac)i.autocomplete=q.ac;
  i.value=A[q.k]||'';
- i.addEventListener('input',function(){var v=i.value.trim();if(v)A[q.k]=i.value;else delete A[q.k];save();var c=i.closest('.q');if(c)c.classList.remove('err');});
+ i.addEventListener('input',function(){var v=i.value.trim();if(v)A[q.k]=i.value;else delete A[q.k];save(q.k);var c=i.closest('.q');if(c)c.classList.remove('err');});
  return i;
 }
+function memoBox(k,ph){
+ var w=el('div','memo'+(A[k+'_memo']?' open':'')),b=el('button','mt','＋ ひとこと書く（任意）');b.type='button';
+ var i=textInput({k:k+'_memo',ph:ph||'補足があればご記入ください'},false);i.setAttribute('aria-label','ひとこと');
+ b.addEventListener('click',function(){w.classList.add('open');i.focus();});
+ w.appendChild(b);w.appendChild(i);w._open=function(){w.classList.add('open');};return w;
+}
+function hasOther(k){var v=A[k];return Array.isArray(v)?v.indexOf('その他')>=0:v==='その他';}
+function toldTag(text,key){var t=el('span','told',text);if(hasPre(key))t.setAttribute('data-told',key);return t;}
 function qCard(q){
  var c=el('div','q'+(q.sub?' sub':''));c.id='q_'+q.k;
  var t=el(q.t==='text'||q.t==='area'?'label':'div','qt',q.q);
  if(q.t==='text'||q.t==='area')t.htmlFor='f_'+q.k;
  if(q.req){t.appendChild(el('small','','必須'));}
  c.appendChild(t);
- if(q.told)c.appendChild(el('span','told',q.told));
+ if(q.told)c.appendChild(toldTag(q.told,q.k));
  if(q.n)c.appendChild(el('p','qn',q.n));
- if(q.t==='single'||q.t==='multi')c.appendChild(chipGroup(q.k,q.o,q.t==='multi'));
+ if(q.t==='single'||q.t==='multi'){var mb=memoBox(q.k,q.mph);c.appendChild(chipGroup(q.k,q.o,q.t==='multi',false,function(){if(hasOther(q.k))mb._open();}));if(hasOther(q.k))mb._open();c.appendChild(mb);}
  else if(q.t==='text'||q.t==='area')c.appendChild(textInput(q,q.t==='area'));
  else if(q.t==='matrix')c.appendChild(matrix(q));
  if(q.req)c.appendChild(el('p','msg','お名前をご記入ください。'));
@@ -403,153 +449,309 @@ function matrix(q){
  var body=el('tbody');
  q.rows.forEach(function(r){
   var key=q.k+'__'+r[0],row=el('tr'),td=el('td','',r[1]);
-  if(r[2])td.appendChild(el('span','told',r[2]));
+  if(r[2])td.appendChild(toldTag(r[2],key));
   row.appendChild(td);
   q.cols.forEach(function(c){
    var d=el('td'),lb=el('label'),inp=el('input');
    var cv=c.replace('\n','');inp.type='radio';inp.name=key;inp.value=cv;inp.checked=A[key]===cv;
    inp.setAttribute('aria-label',r[1]+'：'+cv);
-   inp.addEventListener('click',function(){ if(A[key]===cv){delete A[key];inp.checked=false;}else{A[key]=cv;} save(); });
+   inp.addEventListener('click',function(){ if(A[key]===cv){delete A[key];inp.checked=false;}else{A[key]=cv;} save(key); });
    lb.appendChild(inp);lb.appendChild(el('i'));d.appendChild(lb);row.appendChild(d);
   });
   body.appendChild(row);
  });
  tb.appendChild(body);return tb;
 }
+function toldBox(q){
+ var b=el('div','tb');
+ b.appendChild(el('b','','これまでに伺った内容'));
+ var ul=el('ul');
+ q.items.forEach(function(it){var li=el('li');li.appendChild(el('span','',it[1]));li.appendChild(el('em','',it[0]));ul.appendChild(li);});
+ b.appendChild(ul);
+ if(q.note)b.appendChild(el('p','',q.note));
+ if(q.fix){var lab=el('label','tbl','違う所や補足があれば、ご記入ください');lab.htmlFor='f_'+q.k;b.appendChild(lab);b.appendChild(textInput({k:q.k},true));}
+ return b;
+}
+function useBox(q){var d=el('dl','ub');q.rows.forEach(function(r){d.appendChild(el('dt','',r[0]));d.appendChild(el('dd',r[2]?'k':'',r[1]));});return d;}
+function node(q){
+ if(q.t==='head')return el('div','hd',q.q);
+ if(q.t==='toldbox')return toldBox(q);
+ if(q.t==='usebox')return useBox(q);
+ return qCard(q);
+}
 function whoClass(v){for(var i=0;i<WHO.length;i++)if(WHO[i][0]===v)return WHO[i][2];return '';}
-function flow(){
- var f=document.createDocumentFragment();
- var lg=el('div','lg');
- TAGS.forEach(function(t){var d=el('div');d.appendChild(el('b','',t[1]));d.appendChild(document.createTextNode(t[2]));lg.appendChild(d);});
- var hd=el('div','hd','「当てはまること」の意味');f.appendChild(hd);f.appendChild(lg);
- var wrap=el('div','steps');
- STEPS.forEach(function(s,i){
-  var n=i+1,c=el('div','st');c.id='st'+n;
-  c.appendChild(el('span','n',String(n)));
-  c.appendChild(el('span','nm',s[0]));
-  function paint(){c.className='st '+whoClass(A['f'+n+'_who']);draw();}
-  c.appendChild(el('span','rl','担当'));c.appendChild(chipGroup('f'+n+'_who',WHO.map(function(w){return [w[0],w[1]];}),false,true,paint));
-  c.appendChild(el('span','rl','使った時間'));c.appendChild(chipGroup('f'+n+'_time',TIME.map(function(w){return [w[0],w[1]];}),false,true,draw));
-  c.appendChild(el('span','rl','当てはまること'));c.appendChild(chipGroup('f'+n+'_tags',TAGS.map(function(w){return [w[0],w[1]];}),true,true,draw));
-  c.className='st '+whoClass(A['f'+n+'_who']);
-  wrap.appendChild(c);
- });
- f.appendChild(wrap);return f;
+function tkey(p,i){return 't_'+p.id+'_'+(i+1);}
+function mudaOn(k){var v=A[k+'_muda']||[];return v.filter(function(x){return x!=='特になし';}).length;}
+function taskCard(p,i){
+ var t=p.tasks[i],k=tkey(p,i),c=el('div','st');
+ c.appendChild(el('span','n',String(i+1)));
+ var nm=el('span','nm',t[0]);if(t[1])nm.appendChild(el('small','',t[1]));if(t[2])nm.appendChild(el('em','tt',t[2]+'に伺った作業'));c.appendChild(nm);
+ var bd=el('span','badge');c.appendChild(bd);
+ function paint(){c.className='st '+whoClass(A[k+'_who'])+(A[k+'_star']?' star':'')+(c._open?' open':'');var m=mudaOn(k);bd.textContent=m?'もったいない '+m:'';bd.style.display=m?'block':'none';draw();}
+ c.appendChild(el('span','rl','担当'));c.appendChild(chipGroup(k+'_who',WHO.map(function(w){return [w[0],w[1]];}),false,true,paint));
+ c.appendChild(el('span','rl','使った時間'));c.appendChild(chipGroup(k+'_time',TIME.map(function(w){return [w[0],w[1]];}),false,true,draw));
+ c.appendChild(el('span','rl mu','もったいないと感じる所'));var mc=chipGroup(k+'_muda',MUDA,true,true,paint);mc.classList.add('mu');c.appendChild(mc);
+ var mb=el('button','mb','くわしく（任意）：使う物・待った時間・ひとこと');mb.type='button';mb.setAttribute('aria-expanded','false');
+ mb.addEventListener('click',function(){c._open=!c._open;mb.setAttribute('aria-expanded',c._open?'true':'false');paint();});
+ c.appendChild(mb);
+ var mo=el('div','more');
+ mo.appendChild(el('span','rl','何を使って進めるか'));mo.appendChild(chipGroup(k+'_tool',TOOL,true,true));
+ mo.appendChild(el('span','rl','止まって待った時間'));mo.appendChild(chipGroup(k+'_wait',WAIT,false,true));
+ mo.appendChild(el('span','rl','ひとこと'));var ip=textInput({k:k+'_memo',ph:'例：この確認のために、毎回電話している'},false);ip.setAttribute('aria-label',t[0]+'：ひとこと');mo.appendChild(ip);
+ var sb=el('button','sb','★ 1月に詳しく話したい');sb.type='button';sb.setAttribute('aria-pressed',A[k+'_star']?'true':'false');
+ sb.addEventListener('click',function(){if(A[k+'_star'])delete A[k+'_star'];else A[k+'_star']=1;sb.setAttribute('aria-pressed',A[k+'_star']?'true':'false');save(k+'_star');paint();});
+ mo.appendChild(sb);c.appendChild(mo);
+ c._open=!!(A[k+'_tool']||A[k+'_wait']||A[k+'_memo']||A[k+'_star']);mb.setAttribute('aria-expanded',c._open?'true':'false');
+ c.className='st '+whoClass(A[k+'_who'])+(A[k+'_star']?' star':'')+(c._open?' open':'');
+ var m0=mudaOn(k);bd.textContent=m0?'もったいない '+m0:'';bd.style.display=m0?'block':'none';
+ return c;
 }
 
-/* ---- 組み立て ---- */
-var main=document.getElementById('main'),bar=document.getElementById('bar');
-S.forEach(function(s){
- var sec=el('section','sec');sec.id=s.id;
- var sh=el('div','sh');
- if(s.no)sh.appendChild(el('span','no',String(s.no)));
- sh.appendChild(el('h2','',s.title));
- if(s.who)sh.appendChild(el('span','for',s.who));
- sec.appendChild(sh);
- if(s.lead)sec.appendChild(el('p','sl',s.lead));
- s.qs.forEach(function(q){
-  if(q.t==='flow')sec.appendChild(flow());
-  else if(q.t==='head')sec.appendChild(el('div','hd',q.q));
-  else sec.appendChild(qCard(q));
+/* ---- 入口：工程を選ぶ ---- */
+var fm=document.getElementById('fm'),who=document.getElementById('who'),pick=document.getElementById('pick');
+document.getElementById('maptold').appendChild(toldBox(MAPTOLD));
+PH.forEach(function(p){
+ var b=el('button','ph'+(p.no?'':' all'));b.type='button';b.id='ph_'+p.id;
+ b.appendChild(el('span','n',p.no?String(p.no):'全'));
+ b.appendChild(el('b','',p.label||p.name));
+ b.appendChild(el('span','d',p.sub));
+ if(TAG[p.id])b.appendChild(el('em','',TAG[p.id]));
+ b.addEventListener('click',function(){
+  var i=A.sel.indexOf(p.id);
+  if(i>=0)A.sel.splice(i,1);else{A.sel.push(p.id);if(!A.cur||!isSel(A.cur))A.cur=p.id;}
+  pick.classList.remove('err');save();sync();
  });
- if(s.expert){
-  var eq={k:s.id+'_expert',t:'text',q:'この章について、もっと詳しい方がいればお名前を教えてください'};
-  s.qs.push(eq);sec.appendChild(qCard(eq));
- }
- main.appendChild(sec);
- if(s.no){var a=el('a');a.href='#'+s.id;a.id='nav_'+s.id;a.appendChild(el('i','',String(s.no)));a.appendChild(el('span','',s.nav||s.title));bar.appendChild(a);}
+ fm.appendChild(b);
 });
-var sv=el('span','save');sv.id='sv';bar.appendChild(sv);
+ENTRY.forEach(function(q){who.appendChild(qCard(q));});
 
-/* ---- 進み具合 ---- */
-function answered(q){
- if(q.t==='flow'){var n=0;for(var i=1;i<=12;i++)if(A['f'+i+'_who'])n++;return n;}
- if(q.t==='matrix'){var m=0;q.rows.forEach(function(r){if(A[q.k+'__'+r[0]])m++;});return m;}
- if(q.t==='head')return 0;
- var v=A[q.k];return (Array.isArray(v)?v.length:v)?1:0;
+/* ---- 工程ごとのシート ---- */
+var main=document.getElementById('main'),bar=document.getElementById('bar'),empty=document.getElementById('empty');
+PH.forEach(function(p){
+ var sec=el('section','sec');sec.id='sh_'+p.id;
+ var sh=el('div','sh');
+ sh.appendChild(el('span','no',p.no?String(p.no):'全'));
+ sh.appendChild(el('h2','',p.name));
+ if(TAG[p.id])sh.appendChild(el('span','for',TAG[p.id]));
+ sec.appendChild(sh);
+ sec.appendChild(el('p','sl',p.lead));
+ var x=X[p.id]||{};
+ p._qs=[];
+ (x.pre||[]).forEach(function(q){p._qs.push(q);sec.appendChild(node(q));});
+ if(p.tasks.length){
+  sec.appendChild(el('div','hd','この工程の作業'));
+  sec.appendChild(el('p','qn',AUTO.task_help));
+  var w=el('div','steps');p.tasks.forEach(function(t,i){w.appendChild(taskCard(p,i));});sec.appendChild(w);
+  p._qs.push({t:'tasks'});
+  var ex={k:p.id+'_extra',t:'area',q:AUTO.extra.q,ph:AUTO.extra.ph};p._qs.push(ex);sec.appendChild(qCard(ex));
+ }
+ if(p.gate){var g={k:'g_'+p.id,t:'single',q:'「'+p.gate[0]+'」は行っていますか',n:p.gate[0]+'は、'+p.gate[1]+'のことです。',o:GATE};p._qs.push(g);sec.appendChild(qCard(g));}
+ if(p.tasks.length){
+  var mw=el('div','mw');mw.appendChild(el('b','','この工程で、いちばんもったいない所'));
+  var wq=[{k:p.id+'_worst',t:'single',q:AUTO.worst,o:p.tasks.map(function(t){return t[0];}).concat(['特にない','わからない'])},
+          {k:p.id+'_freq',t:'single',q:AUTO.freq,o:FREQ},
+          {k:p.id+'_cause',t:'multi',q:AUTO.cause,o:CAUSE}];
+  p._qs.push({t:'head',q:'この工程で、いちばんもったいない所'});
+  wq.forEach(function(q){p._qs.push(q);mw.appendChild(qCard(q));});
+  sec.appendChild(mw);
+ }
+ (x.qs||[]).forEach(function(q){p._qs.push(q);sec.appendChild(node(q));});
+ var eq={k:p.id+'_expert',t:'text',q:AUTO.expert};
+ p._qs.push(eq);sec.appendChild(qCard(eq));
+ var nx=el('div','nx'),pv=el('button','btn sec2 pvb','前の工程へ'),nb=el('button','btn nxb','次の工程へ');
+ pv.type='button';nb.type='button';
+ pv.addEventListener('click',function(){move(-1);});nb.addEventListener('click',function(){move(1);});
+ nx.appendChild(pv);nx.appendChild(nb);sec.appendChild(nx);
+ main.appendChild(sec);
+});
+function sync(){
+ var sel=order();
+ if(!sel.some(function(p){return p.id===A.cur;}))A.cur=sel.length?sel[0].id:null;
+ PH.forEach(function(p){
+  document.getElementById('ph_'+p.id).setAttribute('aria-pressed',isSel(p.id)?'true':'false');
+  document.getElementById('sh_'+p.id).className='sec'+(isSel(p.id)?' sel':'')+(p.id===A.cur?' cur':'');
+ });
+ bar.textContent='';
+ if(!sel.length)bar.appendChild(el('span','hint','工程を選ぶと、ここに並びます'));
+ sel.forEach(function(p,i){
+  var a=el('a');a.href='#sh_'+p.id;a.id='nav_'+p.id;
+  a.appendChild(el('i','',p.no?String(p.no):'全'));a.appendChild(el('span','',p.name));
+  a.addEventListener('click',function(e){e.preventDefault();go(p.id);});
+  bar.appendChild(a);
+  var s=document.getElementById('sh_'+p.id);
+  s.querySelector('.pvb').style.visibility=i?'visible':'hidden';
+  s.querySelector('.nxb').textContent=i<sel.length-1?'次の工程へ：'+sel[i+1].name:'送信へ進む';
+ });
+ if(sel.length){var ad=el('a','add','＋ 工程を選び直す');ad.href='#pick';ad.addEventListener('click',function(e){e.preventDefault();pick.scrollIntoView({block:'start'});});bar.appendChild(ad);}
+ if(sel.length>6)bar.classList.add('many');else bar.classList.remove('many');
+ var sv=el('span','save');sv.id='sv';bar.appendChild(sv);
+ empty.style.display=sel.length?'none':'block';
+ progress();draw();
+}
+function go(id){A.cur=id;save();sync();document.getElementById('sh_'+id).scrollIntoView({block:'start'});}
+function move(d){
+ var sel=order(),i=-1;sel.forEach(function(p,n){if(p.id===A.cur)i=n;});
+ var j=i+d;if(j<0)return;
+ if(j>=sel.length){document.getElementById('send').scrollIntoView({block:'start'});return;}
+ go(sel[j].id);
+}
+
+/* ---- 進み具合（先に入れてある内容は数えない） ---- */
+function has(k){var v=A[k];return (Array.isArray(v)?v.length:v)?1:0;}
+function answered(p,q){
+ if(q.t==='tasks'){var n=0;p.tasks.forEach(function(t,i){var k=tkey(p,i);if(A[k+'_who']||A[k+'_time']||A[k+'_muda'])n++;});return n;}
+ if(q.t==='matrix'){var m=0;q.rows.forEach(function(r){var k=q.k+'__'+r[0];if(A[k]&&mine(k))m++;});return m;}
+ if(q.t==='head'||q.t==='usebox')return 0;
+ if(q.t==='toldbox')return q.fix?has(q.k):0;
+ return (has(q.k)&&mine(q.k))?1:0;
+}
+function deepList(){
+ var box=document.getElementById('dd');if(!box)return;box.textContent='';
+ var L=[];
+ order().forEach(function(p){
+  p.tasks.forEach(function(t,i){if(A[tkey(p,i)+'_star'])L.push(p.name+'：'+t[0]);});
+  var wv=A[p.id+'_worst'];if(wv&&wv!=='特にない'&&wv!=='わからない')L.push(p.name+'：'+wv+'（いちばんもったいない所）');
+ });
+ box.appendChild(el('b','','1月の初回ミーティングで、詳しく伺う所'));
+ if(!L.length){box.appendChild(el('p','','作業の「★ 1月に詳しく話したい」や、工程ごとの「いちばんもったいない所」を選ぶと、ここに並びます。'));return;}
+ var ul=el('ul');L.forEach(function(x){ul.appendChild(el('li','',x));});box.appendChild(ul);
 }
 function progress(){
+ deepList();
  var total=0;
- S.forEach(function(s){var n=0;s.qs.forEach(function(q){n+=answered(q);});total+=n;var a=document.getElementById('nav_'+s.id);if(a)a.className=n?'on':'';});
- var e=document.getElementById('sv');e.textContent='';
+ order().forEach(function(p){var n=0;p._qs.forEach(function(q){n+=answered(p,q);});total+=n;var a=document.getElementById('nav_'+p.id);if(a)a.className=(n?'on':'')+(p.id===A.cur?' now':'');});
+ var e=document.getElementById('sv');if(!e)return;e.textContent='';
  e.appendChild(el('b','',String(total)));e.appendChild(document.createTextNode('項目に回答済み・自動で保存'));
 }
 
-/* ---- 右の図 ---- */
+/* ---- 右の図：工程ごとに使った時間 ---- */
 var cols=document.getElementById('cols'),xs=document.getElementById('xs'),sts=document.getElementById('sts'),nl=document.getElementById('nl');
-STEPS.forEach(function(st,i){var li=el('li');li.appendChild(el('em','',String(i+1)));li.appendChild(document.createTextNode(st[1]));nl.appendChild(li);});
+var P9=PH.filter(function(p){return p.no;});
+P9.forEach(function(p){var li=el('li');li.appendChild(el('em','',String(p.no)));li.appendChild(document.createTextNode(p.name));nl.appendChild(li);});
 function timeOf(v){for(var i=0;i<TIME.length;i++)if(TIME[i][0]===v)return TIME[i];return null;}
-function whoLabel(v){for(var i=0;i<WHO.length;i++)if(WHO[i][0]===v)return WHO[i][1];return '';}
+function r1(n){return String(Math.round(n*10)/10);}
+function phaseSum(p){
+ var s={inn:0,out:0,any:false,over:false,outN:0};
+ p.tasks.forEach(function(t,i){
+  var k=tkey(p,i),wc=whoClass(A[k+'_who']),tm=timeOf(A[k+'_time']);
+  if(wc==='out')s.outN++;
+  if(tm&&tm[2]!=null&&wc!=='none'){s.any=true;if(tm[0]==='w2')s.over=true;if(wc==='out')s.out+=tm[2];else s.inn+=tm[2];}
+ });
+ return s;
+}
 function draw(){
  cols.textContent='';xs.textContent='';sts.textContent='';
- var max=0,outN=0,redoN=0,top=null,any=false,D=[];
- STEPS.forEach(function(s,i){
-  var n=i+1,w=A['f'+n+'_who'],wc=whoClass(w),t=timeOf(A['f'+n+'_time']);
-  var days=(t&&t[2]!=null&&wc!=='none')?t[2]:null;
-  if(days!=null){any=true;if(days>max)max=days;if(!top||days>top[1])top=[s[1],days];}
-  D.push([n,s[1],w,wc,t,days,(A['f'+n+'_tags']||[]).indexOf('redo')>=0]);
- });
- if(!any)cols.appendChild(el('div','ph','担当と時間を選ぶと、ここに棒が立ちます'));
- D.forEach(function(d){
-  if(d[3]==='out')outN++;
-  if(d[6])redoN++;
-  var c=el('div','col '+d[3]);c.tabIndex=0;
-  if(d[5]!=null)c.appendChild(el('b','',d[4][3]));
-  var bar2=el('i');bar2.style.height=(d[5]!=null&&max?Math.max(4,Math.round(d[5]/max*78)):0)+'px';c.appendChild(bar2);
-  var tip=d[0]+' '+d[1]+'：'+(d[5]!=null?d[4][1]:'時間は未回答')+(d[2]?'（'+whoLabel(d[2])+'）':'')+(d[6]?'・やり直しあり':'');
+ var D=P9.map(phaseSum),max=0,any=false,sum=0,over=false,outN=0,top=null;
+ D.forEach(function(d,i){var t=d.inn+d.out;if(d.any){any=true;sum+=t;if(d.over)over=true;if(t>max)max=t;if(!top||t>top[1])top=[P9[i].name,t];}outN+=d.outN;});
+ if(!any)cols.appendChild(el('div','ph0','担当と時間を選ぶと、ここに棒が立ちます'));
+ P9.forEach(function(p,i){
+  var d=D[i],t=d.inn+d.out,c=el('div','col'+(p.id===A.cur?' now':''));c.tabIndex=0;
+  if(d.any)c.appendChild(el('b','',r1(t)+(d.over?'+':'')));
+  var H=d.any&&max?Math.max(6,Math.round(t/max*78)):0,ho=t?Math.round(H*d.out/t):0;
+  if(ho){var so=el('span','so');so.style.height=ho+'px';c.appendChild(so);}
+  var bi=el('i');bi.style.height=Math.max(0,H-ho)+'px';c.appendChild(bi);
+  var tip=p.no+' '+p.name+'：'+(d.any?r1(t)+'日'+(d.over?'以上':'')+(d.out?'（うち外部の方 '+r1(d.out)+'日）':''):(isSel(p.id)?'時間は未回答':'選んでいない工程'));
   c.appendChild(el('span','tip',tip));c.setAttribute('aria-label',tip);
   cols.appendChild(c);
-  xs.appendChild(el('span',d[3]+(d[6]?' redo':''),String(d[0])));
+  xs.appendChild(el('span',(isSel(p.id)?'in':'')+(p.id===A.cur?' now':''),String(p.no)));
  });
  function stat(lab,val,unit,wide){var d=el('div',wide?'w':'');d.appendChild(el('span','',lab));var b=el('b','',val);if(unit)b.appendChild(el('small','',unit));d.appendChild(b);sts.appendChild(d);}
- stat('外部に依頼',String(outN),'工程');
- stat('やり直しあり',String(redoN),'工程');
+ stat('外部の方が担当',String(outN),'作業');
+ stat('使った時間の合計',any?r1(sum):'―',any?(over?'日以上':'日'):'');
+ var mn=0,sn=0;P9.forEach(function(p){p.tasks.forEach(function(t,i){var k=tkey(p,i);if(mudaOn(k))mn++;if(A[k+'_star'])sn++;});});
+ stat('もったいない印',String(mn),'作業');
+ stat('詳しく話したい',String(sn),'作業');
  stat('いちばん時間を使った工程',top?top[0]:'―','',true);
 }
 
 /* ---- 送信 ---- */
 function val(k){var v=A[k];if(Array.isArray(v))return v.join('、');return v||'―';}
+function tagOf(k){return hasPre(k)?(changed(k)?'（変更あり）':'（伺った内容のまま）'):'';}
 function labelOf(list,v){for(var i=0;i<list.length;i++)if(list[i][0]===v)return list[i][1];return '―';}
+function lineOf(L,q){
+ if(q.t==='matrix'){L.push('■ '+q.q);q.rows.forEach(function(r){var k=q.k+'__'+r[0];L.push('　・'+r[1]+'：'+(A[k]||'―')+tagOf(k));});}
+ else if(q.t==='head'){L.push('■ '+q.q);}
+ else if(q.t==='usebox'){}
+ else if(q.t==='toldbox'){if(q.fix)L.push('■ 伺った内容への補足：'+val(q.k));}
+ else{L.push((q.sub?'　・':'■ ')+q.q+'：'+val(q.k)+tagOf(q.k)+(A[q.k+'_memo']?'（ひとこと：'+A[q.k+'_memo']+'）':''));}
+}
 function buildText(){
- var L=[];
- S.forEach(function(s){
-  L.push('');L.push('【'+(s.no?s.no+' ':'')+s.title+'】');
-  s.qs.forEach(function(q){
-   if(q.t==='flow'){
-    STEPS.forEach(function(st,i){var n=i+1,tg=(A['f'+n+'_tags']||[]).map(function(x){return labelOf(TAGS,x);}).join('、')||'―';
-     L.push(n+' '+st[0]+'｜担当：'+labelOf(WHO,A['f'+n+'_who'])+'｜時間：'+labelOf(TIME,A['f'+n+'_time'])+'｜当てはまること：'+tg);});
-   }else if(q.t==='matrix'){
-    L.push('■ '+q.q);q.rows.forEach(function(r){L.push('　・'+r[1]+'：'+(A[q.k+'__'+r[0]]||'―'));});
-   }else if(q.t==='head'){L.push('■ '+q.q);
-   }else{L.push((q.sub?'　・':'■ ')+q.q+'：'+val(q.k));}
+ var L=[],sel=order();
+ L.push('【ご記入者】');
+ L.push('■ 会社名：'+val('company'));L.push('■ お名前：'+val('name'));
+ L.push('■ 回答した工程：'+(sel.map(function(p){return p.name;}).join('、')||'―'));
+ L.push('■ 思い浮かべる1台：'+val('unit_type'));
+ L.push('■ 流れで実際と違う所：'+val('s2_fix'));
+ sel.forEach(function(p){
+  L.push('');L.push('【'+(p.no?p.no+' ':'')+p.name+'】');
+  p._qs.forEach(function(q){
+   if(q.t==='tasks'){p.tasks.forEach(function(t,i){var k=tkey(p,i),s=(i+1)+' '+t[0]+(t[1]?'（'+t[1]+'）':'')+'｜担当：'+labelOf(WHO,A[k+'_who'])+'｜時間：'+labelOf(TIME,A[k+'_time'])+'｜もったいない所：'+val(k+'_muda');
+     if(A[k+'_tool'])s+='｜使う物：'+val(k+'_tool');if(A[k+'_wait'])s+='｜待った時間：'+A[k+'_wait'];if(A[k+'_memo'])s+='｜ひとこと：'+A[k+'_memo'];if(A[k+'_star'])s+='｜★1月に詳しく話したい';L.push(s);});}
+   else lineOf(L,q);
   });
  });
  return L.join('\n').trim();
 }
-var go=document.getElementById('go'),done=document.getElementById('done'),fail=document.getElementById('fail');
+function copyText(t,b,label){
+ function ok(){b.textContent='コピーしました';setTimeout(function(){b.textContent=label;},2500);}
+ function fallback(){var ta=el('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fallback();});}else fallback();
+}
+var gob=document.getElementById('go'),done=document.getElementById('done'),fail=document.getElementById('fail');
 if(!LIVE)document.getElementById('pv').style.display='inline-block';
-go.addEventListener('click',function(){
+gob.addEventListener('click',function(){
  done.style.display='none';fail.style.display='none';
+ if(!order().length){pick.classList.add('err');pick.scrollIntoView({block:'start'});return;}
  if(!(A.name||'').trim()){var c=document.getElementById('q_name');c.classList.add('err');c.scrollIntoView({block:'center'});document.getElementById('f_name').focus();return;}
  if(document.getElementById('hp').value)return;
  if(!LIVE){done.style.display='block';return;}
- go.disabled=true;go.textContent='送信しています';
- var payload={access_key:ACCESS,subject:'【ヒアリングシート】ご回答が届きました（'+(A.company?A.company+' ':'')+A.name+'様）',from_name:'ロアニクス株式会社 ヒアリングシート',name:A.name,company:A.company||'',message:buildText(),data:JSON.stringify(A),botcheck:''};
+ gob.disabled=true;gob.textContent='送信しています';
+ var names=order().map(function(p){return p.name;}).join('・');
+ var payload={access_key:ACCESS,subject:'【ヒアリングシート】ご回答が届きました（'+(A.company?A.company+' ':'')+A.name+'様／'+names+'）',from_name:'ロアニクス株式会社 ヒアリングシート',name:A.name,company:A.company||'',message:buildText(),data:JSON.stringify(A),botcheck:''};
  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
  .then(function(r){return r.json();})
  .then(function(j){if(j&&j.success){done.style.display='block';}else{fail.style.display='block';}})
  .catch(function(){fail.style.display='block';})
- .then(function(){go.disabled=false;go.textContent='回答を送信する';});
+ .then(function(){gob.disabled=false;gob.textContent='回答を送信する';});
 });
 document.getElementById('pr').addEventListener('click',function(){window.print();});
-document.getElementById('cp').addEventListener('click',function(){
- var t=buildText(),b=this;
- function ok(){b.textContent='コピーしました';setTimeout(function(){b.textContent='回答をコピーする';},2500);}
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fallback();});}else fallback();
- function fallback(){var ta=el('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}
-});
+document.getElementById('cp').addEventListener('click',function(){copyText(buildText(),this,'回答をコピーする');});
 
-progress();draw();
+/* ---- ほかの方にお願いするときの文面（工程を選ぶと、その工程が開くリンクになる） ---- */
+var askt=document.getElementById('askt'),askp=document.getElementById('askp'),askSel=[];
+function askText(){
+ var ps=PH.filter(function(p){return askSel.indexOf(p.id)>=0;});
+ askt.value=[
+  'お疲れさまです。',
+  '1月から始まる業務の見直しに向けて、今の仕事の流れを整理しています。',
+  '下のページで、ご担当の工程のシートにご回答をお願いします。選ぶだけの設問が中心です。',
+  '',
+  'お願いしたい工程：'+ps.map(function(p){return p.name;}).join('、'),
+  'ページ：'+PAGE+(ps.length?'#'+ps.map(function(p){return p.id;}).join('+'):''),
+  'ご回答の目安：',
+  '',
+  '途中で閉じても、同じパソコンで開けば続きから入力できます。',
+  'お名前を入れて、最後の「回答を送信する」を押してください。'
+ ].join('\n');
+}
+PH.forEach(function(p){
+ var b=el('button','chip multi',p.name);b.type='button';b.setAttribute('aria-pressed','false');
+ b.addEventListener('click',function(){var i=askSel.indexOf(p.id);if(i>=0)askSel.splice(i,1);else askSel.push(p.id);b.setAttribute('aria-pressed',i>=0?'false':'true');askText();});
+ askp.appendChild(b);
+});
+askText();
+document.getElementById('askc').addEventListener('click',function(){copyText(askt.value,this,'文面をコピーする');});
+
+/* ---- リンクで工程が指定されているとき（例：#p2+p4）は、その工程を選んだ状態で開く ---- */
+(function(){
+ var m=/^#(p[1-9a](\+p[1-9a])*)$/.exec(location.hash||'');
+ if(!m)return;
+ var first=null;
+ m[1].split('+').forEach(function(id){if(byId(id)){if(!isSel(id))A.sel.push(id);if(!first)first=id;}});
+ if(first)A.cur=first;
+})();
+
+marks();sync();
 })();
 </script>
 </body>
