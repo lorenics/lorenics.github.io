@@ -1,0 +1,19 @@
+{
+	// lorenics.com の置き方。公開用の一式（dist）は build.mjs が作る
+	"name": "lorenics-site",
+	"main": "worker.js",
+	"compatibility_date": "2026-11-01",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		"html_handling": "auto-trailing-slash",
+		"not_found_handling": "none",
+		// この3つだけ、先に受け渡しの仕組みを通す
+		"run_worker_first": ["/*.html", "/*.mp4", "/*.glb"]
+	},
+	// 自動で付く住所（workers.dev）は出さない
+	"workers_dev": false,
+	"preview_urls": false,
+	// 見た人の記録を Cloudflare に残さない
+	"observability": { "enabled": false }
+}
