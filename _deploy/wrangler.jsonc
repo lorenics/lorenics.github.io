@@ -11,6 +11,8 @@
 		// この3つだけ、先に受け渡しの仕組みを通す
 		"run_worker_first": ["/*.html", "/*.mp4", "/*.glb"]
 	},
+	// この仕組みが受け持つ住所
+	"routes": [{ "pattern": "lorenics.com/*", "zone_name": "lorenics.com" }],
 	// 自動で付く住所（workers.dev）は出さない
 	"workers_dev": false,
 	"preview_urls": false,
