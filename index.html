@@ -204,7 +204,22 @@
     chk();
   });
 })();
-</script><style>.roi-sec{padding:30px 0 110px}@media (max-width:900px){.roi-sec{padding:10px 0 72px}}</style></head>
+</script><style>.roi-sec{padding:30px 0 110px}@media (max-width:900px){.roi-sec{padding:10px 0 72px}}</style><style>
+.vd{padding:110px 0 40px}
+.vd .h2 em{font-style:normal;color:#0a5fd0}
+.vd-box{position:relative;margin-top:40px;border-radius:24px;overflow:hidden;background:#05070b;aspect-ratio:16/9;border:1px solid #dbe7f7;box-shadow:0 30px 70px rgba(5,40,110,.16)}
+.vd-box video{display:block;width:100%;height:100%;object-fit:contain}
+.vd-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:rgba(5,12,26,.18);cursor:pointer;transition:background .2s}
+.vd-play:hover{background:rgba(5,12,26,.05)}
+.vd-play span{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:16px;padding:12px 32px 12px 12px;border-radius:999px;background:#fff;color:#141b26;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;font-weight:900;font-size:22px;line-height:1.3;white-space:nowrap;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.vd-play i{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#0a5fd0}
+.vd-play svg{display:block;margin-left:4px}
+.vd-play:focus-visible{outline:4px solid #0a5fd0;outline-offset:-8px}
+.vd-play[hidden]{display:none}
+.vd-cap{margin:16px 0 0;font-size:16px;line-height:1.8;font-weight:700;color:#3a4658}
+@media (max-width:900px){.vd{padding:72px 0 24px}.vd-box{margin-top:28px;border-radius:16px}.vd-play span{gap:10px;padding:7px 20px 7px 7px;font-size:16px;top:42%}.vd-play i{width:44px;height:44px}.vd-play svg{width:18px;height:18px;margin-left:3px}.vd-cap{font-size:15px}}
+</style>
+</head>
 <body>
 <!-- wbr:budoux --><div class="tb" id="tb">
 <a class="c-skip" href="#main">本文へ<wbr>スキップ</a>
@@ -235,6 +250,20 @@
 <div class="muda-map"><img src="images/home/ai-map-thumb.webp" width="1200" height="738" alt="設備メーカーの工程表。営業・見積から受注・設計・製作・社内デバッグ・出荷・納品・アフターまでを担当ごとに並べ、やり直し・探す・教える・書き写す・待つが起きる所に赤い印を付けている" loading="lazy"><span class="mk mk-0" style="left:35.0%;top:41.0%"><i></i><b>やり直し</b></span><span class="mk mk-0" style="left:44.2%;top:41.0%"><i></i><b>やり直し</b></span><span class="mk mk-0" style="left:64.2%;top:41.8%"><i></i><b>やり直し</b></span><span class="mk mk-0" style="left:79.0%;top:41.3%"><i></i><b>やり直し</b></span><span class="mk mk-1" style="left:22.3%;top:22.5%"><i></i><b>探す</b></span><span class="mk mk-1" style="left:51.7%;top:69.8%"><i></i><b>探す</b></span><span class="mk mk-1" style="left:95.5%;top:20.2%"><i></i><b>探す</b></span><span class="mk mk-2" style="left:63.8%;top:34.3%"><i></i><b>教える</b></span><span class="mk mk-2" style="left:78.2%;top:10.8%"><i></i><b>教える</b></span><span class="mk mk-3" style="left:63.8%;top:58.0%"><i></i><b>書き写す</b></span><span class="mk mk-3" style="left:86.8%;top:34.3%"><i></i><b>書き写す</b></span><span class="mk mk-4" style="left:51.7%;top:81.7%"><i></i><b>待つ</b></span></div>
 </div>
 <p class="muda-cap">設備メーカーの<wbr>工程の<wbr>例　<a href="ai-map.html">工程ごとに<wbr>見る ›</a></p>
+</div>
+</section>
+<section class="vd nx" id="value-movie" aria-labelledby="vd-h">
+<div class="wrap">
+<p class="kicker">2分の動画</p>
+<h2 class="h2" id="vd-h">ロアニクスは<br><em>どこで<wbr>何を</em><wbr>しているか</h2>
+<div class="vd-box">
+<video id="vd-v" controls playsinline preload="none" poster="video/lorenics-value-poster.webp" width="1920" height="1080" aria-describedby="vd-cap">
+<source src="video/lorenics-value-720.mp4" type="video/mp4" media="(max-width:900px)">
+<source src="video/lorenics-value-1080.mp4" type="video/mp4">
+</video>
+<button class="vd-play" id="vd-b" type="button" hidden><span><i aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z" fill="#fff"></path></svg></i>動画を見る</span></button>
+</div>
+<p class="vd-cap" id="vd-cap">1台の車が<wbr>できるまでを<wbr>たどります　<wbr>2分6秒　<wbr>音楽と<wbr>文字だけで<wbr>声は<wbr>ありません</p>
 </div>
 </section>
 <section class="g3 nx" id="sim3d" aria-labelledby="g3-h">
@@ -337,5 +366,12 @@
 </footer>
 <button class="motion-stop" type="button" id="motion-stop" aria-pressed="false"><i aria-hidden="true"></i><span>アニメーションを<wbr>停止する</span></button>
 </div>
+<script>
+(function(){var v=document.getElementById('vd-v'),b=document.getElementById('vd-b');if(!v||!b)return;
+v.controls=false;b.hidden=false;
+b.addEventListener('click',function(){b.hidden=true;v.controls=true;v.play();v.focus()});
+v.addEventListener('play',function(){b.hidden=true;v.controls=true});
+v.addEventListener('ended',function(){if(document.fullscreenElement)return;v.controls=false;v.load();b.hidden=false})})();
+</script>
 </body>
 </html>
